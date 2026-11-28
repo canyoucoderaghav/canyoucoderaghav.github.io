@@ -13,7 +13,7 @@
   "linkedin": "https://www.linkedin.com/in/raghavbitsp/",
   "github": "https://github.com/canyoucoderaghav",
   "resume": "files/Raghav_Mundra_Resume.pdf",
-  "photo": "assets/raghav.jpg",
+  "photo": "assets/raghav_portrait.jpg",
   "figures": [
     {
       "value": "2",
@@ -179,6 +179,33 @@
     {
       "title": "Next initiation in progress",
       "text": "A third company is being researched with the same process. Coverage will appear here when the report is complete."
+    }
+  ],
+  "interests_title": "Off the clock",
+  "interests": [
+    {
+      "title": "Cricket",
+      "text": "Will argue a batting order as hard as a terminal growth rate."
+    },
+    {
+      "title": "Trekking & stargazing",
+      "text": "Happiest somewhere with no network and a clear night sky."
+    },
+    {
+      "title": "Guitar",
+      "text": "Learning on a Kadence acoustic, one chord at a time."
+    },
+    {
+      "title": "Reading",
+      "text": "Geopolitics, markets history and the stories behind big companies."
+    },
+    {
+      "title": "Cooking",
+      "text": "Indian food, meat dishes and a Spanish omelette I will defend in any interview."
+    },
+    {
+      "title": "Chai",
+      "text": "Kulhad chai, a sunset, and the smell after rain."
     }
   ]
 }

@@ -47,7 +47,7 @@ nav a[aria-current=page]{border-color:var(--red)}
 .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
 .btn.p{background:var(--red);border-color:var(--red);color:#fff}
-.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:start}.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid var(--bg);box-shadow:0 0 0 2px var(--red)}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.85fr);grid-template-areas:"text photo";column-gap:clamp(24px,5vw,64px);row-gap:18px;align-items:center}.hero .htext{grid-area:text}.hero .portrait{grid-area:photo}.hero .panel{grid-area:side}.portrait{margin:0;position:relative;width:100%;max-width:350px;justify-self:end}.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:4px;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}.portrait:before{content:"";position:absolute;left:0;top:0;width:44px;height:6px;background:var(--red);border-radius:4px 0 0 0}.portrait figcaption{font-size:13px;color:var(--muted);margin-top:8px;display:flex;justify-content:space-between;gap:8px}.hero .panel{max-width:330px;justify-self:end;width:100%;box-sizing:border-box}.offc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px;margin-top:18px}.offc div{border-top:2px solid var(--red);padding-top:10px}.offc b{font:600 18px "Source Serif 4",serif;display:block}.offc p{margin:4px 0 0;color:var(--muted);font-size:15px}
 .rlink{display:block;text-decoration:none;color:var(--ink);padding:12px 0;border-top:1px solid var(--rule)}.rlink:hover b{text-decoration:underline}.rlink>b{font:600 20px 'Source Serif 4',serif;display:block}.rlink>span{display:block;font-size:13px;color:var(--muted)}.rlink .rrow{display:flex;gap:4px 14px;flex-wrap:wrap;font-size:14px;color:var(--ink);margin-top:4px}
 .cover{position:relative;border-top:6px solid var(--red);background:var(--panel);padding:14px 14px 0}
 .cover img{display:block;width:100%;aspect-ratio:560/692;object-fit:cover}
@@ -129,7 +129,7 @@ select{font:16px Inter,sans-serif;padding:8px 10px;min-height:44px;background:va
 .empty{padding:16px 18px;background:var(--panel);color:var(--muted);font-size:14px}
 pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
 @media(max-width:900px){.doc{grid-template-columns:1fr}.toc{position:sticky;top:0;z-index:4;background:var(--bg);display:flex;flex-wrap:nowrap;overflow-x:auto;border:0;gap:6px;padding:8px 0;margin:0 -4px}.toc button{border:1px solid var(--rule);padding:6px 10px;margin:0;white-space:nowrap;flex:none}.toc button.on{border-color:var(--red)}}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.avatar{width:88px;height:88px}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;grid-template-areas:"photo" "text"}.portrait{max-width:220px;justify-self:start}.portrait figcaption{flex-direction:column;gap:0}.hero .panel{max-width:none}.offc{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}
 .fig1+.fig1,.creds div+div,.steps div+div{border-left:0;padding-left:0}.fig1{border-bottom:1px solid var(--rule)}nav{margin-left:0;flex-wrap:nowrap;overflow-x:auto;width:100%}nav a{flex:none;padding:10px 9px}.drow,.medov{grid-template-columns:1fr}.medov>span{display:none}.tl2,.creds{grid-template-columns:1fr}.cover .tag{left:8px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -239,15 +239,13 @@ const soonCards=()=>P.upcoming.map(u=>`<article class="card soon"><h3>${esc(u.ti
 
 /* views */
 function home(){
-  return `<section class="band hero"><div>
-    <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><img class="avatar" src="${esc(P.photo)}" alt="${esc(P.name)}" width="120" height="120">
-    <div><div class="kicker" style="margin:0 0 6px">${esc(P.kicker)}</div><h1 style="font-size:clamp(38px,5.4vw,60px)">${esc(P.name)}</h1></div></div>
+  return `<section class="band hero"><div class="htext">
+    <div class="kicker" style="margin:0 0 8px">${esc(P.kicker)}</div><h1 style="font-size:clamp(40px,5.8vw,66px)">${esc(P.name)}</h1>
     <p style="font:600 clamp(19px,2vw,23px) 'Source Serif 4',serif;margin-top:16px">${esc(P.role_line)}</p>
     ${P.summary.map(s=>`<p>${esc(s)}</p>`).join('')}
     <div class="btns"><a class="btn p" href="#research">Read my research</a><a class="btn" href="${esc(P.resume)}">Resume (PDF)</a>${links()}</div></div>
-    <aside class="panel"><div class="kicker" style="margin-bottom:6px">Initiations of coverage</div>
-    ${C.map(c=>`<a class="rlink" href="#${c.id}"><b>${esc(c.name)}</b><span>${esc(c.sector)} · ${dfmt(c.initiation.date)}</span><span class="rrow"><span>Fair value <b>${rs(c.initiation.fair_value)}</b></span><span>Price ${rs(c.live.price)}</span><span>Street ${rs(c.consensus.median)}</span></span></a>`).join('')}
-    <div class="meta" style="margin-top:10px">${esc(P.upcoming[0].title)}.</div></aside></section>
+    <figure class="portrait"><img src="${esc(P.photo)}" alt="${esc(P.name)}" width="553" height="692"><figcaption><span>${esc(P.location)}</span><span>BITS Pilani · CFA L2 cleared</span></figcaption></figure>
+</section>
   <section class="band" style="padding-top:0;border:0"><div class="figs" style="margin-top:0">${P.figures.map(f=>`<div class="fig1"><b>${esc(f.value)}</b><span>${esc(f.label)}</span></div>`).join('')}</div></section>
   <section class="band"><div class="kicker">Equity research</div><h2>Two initiations: earnings in line with the Street, values ${num(Math.min(...C.map(c=>c.live.gap_to_street)))}–${num(Math.max(...C.map(c=>c.live.gap_to_street)))}% below the broker median</h2>
     <p class="meta">Each chart: my bear-to-bull range and fair value, every broker's latest target, and today's price. Hover a dot for the broker.</p>
@@ -256,6 +254,7 @@ function home(){
   <section class="band grid2"><div><h2>Experience</h2>${P.experience.map(x=>`<p style="margin-top:12px"><b>${esc(x.org)}</b><br><span class="meta">${esc(x.role)} · ${esc(x.dates)}</span></p>`).join('')}<a href="#experience">Experience, projects and skills →</a></div>
     <div><h2>Credentials</h2><div class="creds">${P.credentials.map(c=>`<div><b>${esc(c.title)}</b><span class="meta">${esc(c.detail)}</span></div>`).join('')}</div>
     <p class="meta" style="margin-top:14px">${esc(P.education[0].title)} · ${esc(P.education[0].detail)} · ${esc(P.education[0].dates)}</p></div></section>
+  ${P.interests?`<section class="band"><div class="kicker">Outside work</div><h2>${esc(P.interests_title||'Off the clock')}</h2><div class="offc">${P.interests.map(x=>`<div><b>${esc(x.title)}</b><p>${esc(x.text)}</p></div>`).join('')}</div></section>`:''}
   ${contactBand()}`;
 }
 const contactBand=()=>`<section class="band" id="contact"><h2>Get in touch</h2><div class="contact"><span>${esc(P.email)}</span><span>${esc(P.phone)}</span><span>${esc(P.location)}</span></div><div class="btns">${links()}<a class="btn" href="${esc(P.resume)}">Resume (PDF)</a></div></section>`;
