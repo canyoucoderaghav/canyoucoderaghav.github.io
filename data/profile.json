@@ -83,9 +83,10 @@
       "dates": "Nov 2026",
       "link": "#research",
       "points": [
-        "Two initiation reports (14 and 12 pages) with 12-month fair values and bull/bear scenarios.",
-        "Live Excel models: three-stage residual income + SOTP for HDFC Bank; 10-year DCF blended with forward P/E for VBL.",
-        "Bridged fair values to 12 brokers' targets: EPS within ~2% of consensus; the 7–28% gap came from cost of equity and method."
+        "Initiated coverage on HDFC Bank and Varun Beverages at Neutral (fair values ₹880 / ₹420) vs 24 positive broker calls.",
+        "Built driver-based Excel models with bull/bear cases: residual income + SOTP for HDFC Bank; DCF + P/E blend for VBL.",
+        "Matched Street EPS within ~2%; bridged values to 12 brokers’ targets per stock, tracing the 7–27% gap to CoE and method.",
+        "Showed VBL’s price implies a 10.4% WACC (~3% equity risk premium): the Street’s 35x P/E rests on a low discount rate."
       ]
     },
     {
@@ -201,11 +202,7 @@
     },
     {
       "title": "Cooking",
-      "text": "Indian food, meat dishes and a Spanish omelette I will defend in any interview."
-    },
-    {
-      "title": "Chai",
-      "text": "Kulhad chai, a sunset, and the smell after rain."
+      "text": "Indian food and a Spanish omelette I will defend in any interview."
     }
   ]
 }
