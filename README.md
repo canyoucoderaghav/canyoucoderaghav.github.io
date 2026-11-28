@@ -2,9 +2,9 @@
 
 Live at **https://canyoucoderaghav.github.io**
 
-A static portfolio built around independent, educational initiation-of-coverage reports on Indian listed companies: a home page (profile, credentials, contact), a research hub, one long-form page per company (snapshot, thesis, financials, Street vs my view, annotated model screenshots, assumptions, valuation, risks, report previews and downloads), a call tracker that measures every broker call and my own against the sector index, and an experience page.
+A static portfolio built around independent, educational initiation-of-coverage reports on Indian listed companies: a home page (profile, credentials, contact), a research hub, one page per company that carries the full initiation report as a story (every section and table, the report's exhibits, interactive charts and annotated model screenshots placed where they belong, report page previews and downloads), a call tracker that measures every broker call and my own against the sector index, and an experience page.
 
-No backend, no paid APIs, no database. GitHub Pages serves `docs/index.html`; a free GitHub Actions job updates prices on the 1st of each month.
+No backend, no paid APIs, no database. GitHub Pages serves `index.html`; a free GitHub Actions job updates prices on the 1st of each month.
 
 ## Layout
 
@@ -18,18 +18,20 @@ data/
   site.json                 site title and URL
   profile.json              home and experience content (summary, roles, projects, credentials, links)
 site/template.html          page design and all charts (one file)
-scripts/build.py            data + template -> docs/index.html, computes tracker returns
+scripts/build.py            data + template -> index.html, computes tracker returns
 scripts/update_prices.py    appends new closes, then rebuilds
 scripts/render_model_shots.py  Excel-style screenshots of chosen workbook ranges
-docs/                       the published site (GitHub Pages serves this folder)
-docs/files/                 report PDFs, Excel models, resume
-docs/assets/                portrait, link-preview image, model screenshots and report page previews
+scripts/import_report.py    report (Claude doc XML) + placement map -> story blocks for the company page
+data/companies/<id>.report.xml / .story.json / .report.json   report source, placement map, generated story
+index.html                  the published site (generated; do not edit by hand)
+files/                 report PDFs, Excel models, resume
+assets/                portrait, link-preview image, model screenshots and report page previews
 .github/workflows/monthly-prices.yml
 ```
 
 ## Hosting
 
-GitHub Pages serves `docs/` from the `main` branch of `canyoucoderaghav.github.io`. Settings → Actions → General → Workflow permissions must be *Read and write* so the monthly job can commit.
+GitHub Pages publishes the repo root of `canyoucoderaghav.github.io` from `main` automatically (user site). Settings → Actions → General → Workflow permissions must be *Read and write* so the monthly job can commit.
 
 ## Routine upkeep
 

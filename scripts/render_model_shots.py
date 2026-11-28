@@ -1,6 +1,6 @@
 """Render Excel-style screenshots of selected workbook ranges (cached values, real styles).
 
-Used once per company to create docs/assets/<id>/model-*.png. Needs openpyxl + Playwright.
+Used once per company to create assets/<id>/model-*.png. Needs openpyxl + Playwright.
 Our own stance/rating cells are blanked so the public images carry no rating.
 """
 import asyncio

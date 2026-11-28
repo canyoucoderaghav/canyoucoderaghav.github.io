@@ -1,0 +1,123 @@
+{
+ "replace": [
+  {
+   "at": "Broker",
+   "block": {
+    "t": "brokers"
+   }
+  }
+ ],
+ "after": [
+  {
+   "at": "Source: company disclosures (C01",
+   "blocks": [
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex01.png",
+     "caption": "Valuation summary: the DCF and P/E values sit either side of the price"
+    }
+   ]
+  },
+  {
+   "at": "The year runs January to December",
+   "blocks": [
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex08.png",
+     "caption": "VBL rose 5.5x to its June-2024 peak, then fell 34%"
+    }
+   ]
+  },
+  {
+   "at": "Volume is the main driver",
+   "blocks": [
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex02.png",
+     "caption": "Volumes have nearly tripled since 2020"
+    },
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex04.png",
+     "caption": "Every 2026 quarter grew 17–29% year on year; summer is the biggest quarter"
+    }
+   ]
+  },
+  {
+   "at": "Revenue grew 25% a year",
+   "blocks": [
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex03.png",
+     "caption": "Revenue tripled since CY19 and the margin rose about three points"
+    }
+   ]
+  },
+  {
+   "at": "Source: screener.in (D01, D02), 27-Nov-2026",
+   "blocks": [
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex05.png",
+     "caption": "VBL has the lowest P/E of its peers and the fastest profit growth"
+    }
+   ]
+  },
+  {
+   "at": "Source: our estimates (Model_Base).",
+   "blocks": [
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex06.png",
+     "caption": "Base case: EPS compounds about 18% a year to CY30E"
+    }
+   ]
+  },
+  {
+   "at": "All 12 brokers we found",
+   "blocks": [
+    {
+     "t": "exhibit",
+     "src": "assets/vbl/ex07.png",
+     "caption": "All brokers are buyers; darker bars are calls made after Q3"
+    }
+   ]
+  }
+ ],
+ "end_of": {
+  "Forecasts": [
+   {
+    "t": "shots",
+    "idx": [
+     1,
+     2
+    ],
+    "title": "In the model: cost of capital and forecast"
+   }
+  ],
+  "Valuation": [
+   {
+    "t": "shots",
+    "idx": [
+     3,
+     4,
+     5
+    ],
+    "title": "In the model: DCF and P/E blend, valuation summary and sensitivities"
+   }
+  ],
+  "Brokerage consensus": [
+   {
+    "t": "chart",
+    "kind": "targets"
+   },
+   {
+    "t": "shots",
+    "idx": [
+     6
+    ],
+    "title": "In the model: the Brokers sheet"
+   }
+  ]
+ }
+}

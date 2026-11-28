@@ -3,7 +3,7 @@
 Reads   data/companies/*.json   one file per covered company (see companies/_template.json)
         data/benchmarks.json    display names for price series
         data/prices/*.csv       daily closes (date, close, adj_close)
-Writes  docs/index.html         the whole site in one file (served by GitHub Pages from /docs)
+Writes  index.html              the whole site in one file (GitHub Pages serves the repo root)
 
 Run:    python scripts/build.py
 """
@@ -15,7 +15,7 @@ import statistics
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-DOCS = ROOT / "docs"
+DOCS = ROOT  # GitHub Pages serves the repo root of <user>.github.io
 TEMPLATE = ROOT / "site" / "template.html"
 HORIZONS = [1, 3, 6, 12]  # months
 
@@ -98,7 +98,7 @@ def build():
     names = json.loads((DATA / "benchmarks.json").read_text())
     companies = []
     for path in sorted((DATA / "companies").glob("*.json")):
-        if path.name.startswith("_"):
+        if path.name.startswith("_") or path.name.count(".") > 1:
             continue
         companies.append(json.loads(path.read_text()))
     companies.sort(key=lambda c: c.get("order", 99))
@@ -129,7 +129,7 @@ def build():
             "gap_to_street": ret(ini["fair_value"], c["consensus"]["median"]),
         }
 
-        # file links: only show files that exist in docs/
+        # file links: only show files that exist in the site
         files = {}
         for k, v in c.get("files", {}).items():
             if v and (v.startswith("http") or (DOCS / v).exists()):
@@ -137,6 +137,8 @@ def build():
         c["files_live"] = files
         c["model_shots"] = [m for m in c.get("model_shots", []) if (DOCS / m["src"]).exists()]
         c["report_previews"] = [m for m in c.get("report_previews", []) if (DOCS / m["src"]).exists()]
+        rp = DATA / "companies" / f"{c['id']}.report.json"
+        c["story"] = json.loads(rp.read_text()) if rp.exists() else []
 
         ours = track_call(s, b, dt.date.fromisoformat(ini["date"]), ini["fair_value"])
         ours["pub_price"] = ini["ref_price"]
@@ -166,10 +168,9 @@ def build():
     blob = json.dumps(site, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = TEMPLATE.read_text().replace("/*__DATA__*/null", blob)
     html = html.replace("/*__OGIMAGE__*/", site["site"].get("site_url", "") + "assets/og.png")
-    DOCS.mkdir(exist_ok=True)
     (DOCS / "index.html").write_text(html)
     (DOCS / ".nojekyll").write_text("")
-    print(f"Built docs/index.html: {len(companies)} companies, {len(tracker)} tracked calls, prices to {as_of}")
+    print(f"Built index.html: {len(companies)} companies, {len(tracker)} tracked calls, prices to {as_of}")
 
 
 if __name__ == "__main__":

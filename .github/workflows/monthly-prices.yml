@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "price-bot@users.noreply.github.com"
-          git add data/prices docs
+          git add data/prices index.html
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Monthly price update $(date +%Y-%m-%d)"
           git push

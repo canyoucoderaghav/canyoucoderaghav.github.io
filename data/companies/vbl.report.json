@@ -1,0 +1,1026 @@
+[
+ {
+  "t": "h2",
+  "text": "Investment summary",
+  "id": "investment-summary"
+ },
+ {
+  "t": "p",
+  "html": "<b>We start coverage with a Neutral stance and a Dec-27 fair value of ₹420, in line with the current ₹425.</b> Varun Beverages is executing well: volumes rose 21% in the first nine months of 2026 and every quarter grew faster than the last. Our earnings forecasts are close to the Street&#x27;s. Where we part company is the price of that growth. Half our value comes from a DCF, and a DCF at a CAPM cost of capital cannot support the 35x forward earnings that brokers apply. We would be buyers below about ₹365, where our fair value offers 15% upside."
+ },
+ {
+  "t": "p",
+  "html": "<b>1. The growth engine is back on.</b> After a wet 2025 summer held volume growth to 8.5%, 2026 has been strong: India volumes are up 22.5% in Q3 and international volumes up 40%, helped by Twizza in South Africa. We forecast 22% volume growth in CY26E and 15% in CY27E, fading to 8% by CY35E. Revenue reaches ₹32,277 cr in CY27E and EPS ₹12.6, against ₹12.4–12.9 in the two full broker reports we read."
+ },
+ {
+  "t": "p",
+  "html": "<b>2. Margins and cash flow are the weak spots.</b> Q3 EBITDA margin fell 140 bp to 21.6% and gross margin 334 bp to 53.1%, as lower-margin international volume grew faster and packaging costs rose. The business is also capital-hungry: over CY21–CY25, operating cash flow of ₹12,300 cr was almost fully absorbed by ₹13,100 cr of investment. Free cash flow turns clearly positive only from CY27E, when the current plant build-out ends."
+ },
+ {
+  "t": "p",
+  "html": "<b>3. The price already pays for the base case.</b> At ₹425 the stock trades at 33.7x CY27E and 28.2x CY28E EPS. Our DCF, at a 12.55% WACC, gives ₹309; 35x CY28E EPS gives ₹528; the 50/50 blend gives ₹419. Our bull case (₹494, +16%) needs margins back near 24.5% and mid-teens volume growth to CY30. Our bear case (₹277, −35%) is a sustained price war with Reliance&#x27;s Campa. The downside is larger than the upside, which is why we are not more positive despite the 34% fall from the June 2024 peak."
+ },
+ {
+  "t": "p",
+  "html": "<b>What would change our view:</b> we would turn positive below about ₹365, or if EBITDA margin returned above 23.5% while volumes kept growing in the high teens. We would turn negative if Campa&#x27;s ₹10 price point forced VBL to cut realisations, or if CY27 capex overshot guidance."
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Rs crore / Rs per share",
+    "CY24A",
+    "CY25A",
+    "CY26E",
+    "CY27E",
+    "CY28E"
+   ],
+   [
+    "Revenue",
+    "20,008",
+    "21,685",
+    "27,249",
+    "32,277",
+    "37,567"
+   ],
+   [
+    "EBITDA",
+    "4,818",
+    "5,070",
+    "6,077",
+    "7,359",
+    "8,716"
+   ],
+   [
+    "EBITDA margin (%)",
+    "24.1",
+    "23.4",
+    "22.3",
+    "22.8",
+    "23.2"
+   ],
+   [
+    "Net profit",
+    "2,634",
+    "3,062",
+    "3,442",
+    "4,265",
+    "5,105"
+   ],
+   [
+    "EPS (Rs)",
+    "7.8",
+    "9.1",
+    "10.2",
+    "12.6",
+    "15.1"
+   ],
+   [
+    "RoE (%)",
+    "22.4",
+    "16.9",
+    "16.4",
+    "17.7",
+    "18.4"
+   ],
+   [
+    "P/E at ₹425 (x)",
+    "54.6",
+    "46.9",
+    "41.8",
+    "33.7",
+    "28.2"
+   ],
+   [
+    "EV/EBITDA at ₹425 (x)",
+    "30.3",
+    "28.8",
+    "24.0",
+    "19.8",
+    "16.7"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: company disclosures (C01, D01), our estimates. EPS on 338.26 crore shares. EV includes ₹2,000 cr net debt and ₹170 cr minority interest.</i>"
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex01.png",
+  "caption": "Valuation summary: the DCF and P/E values sit either side of the price"
+ },
+ {
+  "t": "h2",
+  "text": "Company overview",
+  "id": "company-overview"
+ },
+ {
+  "t": "p",
+  "html": "Varun Beverages makes, bottles and distributes PepsiCo&#x27;s soft drinks, juices and water across India and a growing list of overseas markets. It is part of the RJ Corp group controlled by Ravi Jaipuria, whose family holds 59.4% of the equity. Foreign institutions own 17.5% and domestic institutions 16.3%."
+ },
+ {
+  "t": "p",
+  "html": "The company accounts for more than 90% of PepsiCo&#x27;s beverage volume in India, under a franchise agreement that runs to April 2049. It operates 54 plants, 38 in India and 16 overseas, and sells in 15 countries. PepsiCo owns the brands and supplies concentrate; VBL owns the plants, the trucks, the coolers and the retailer relationships. That split matters for valuation. VBL earns a bottler&#x27;s return on a large asset base, not a brand owner&#x27;s return on a small one."
+ },
+ {
+  "t": "p",
+  "html": "The portfolio spans carbonated soft drinks (Pepsi, 7UP, Mountain Dew, Mirinda, Sting), juice-based and dairy drinks (Tropicana, Slice, Nimbooz) and Aquafina water. Carbonated drinks were 73% of Q3 CY26 volume and water 22%. Low- and no-sugar variants were 88% of India volume in Q3, up from 44% a year earlier."
+ },
+ {
+  "t": "p",
+  "html": "Outside India, its territories include Nepal, Sri Lanka, Morocco, Zambia, Zimbabwe, the DRC and, since 2024, South Africa. It bought the South African bottler BevCo in 2024 and its Twizza brand this year, merging the two in August. Kenya started operations in 2026, and the company now distributes Mondelez products in Zimbabwe. It also sells snacks in several African markets, and those sales rose 72% in Q3. In August it set up KIVA Spirits to enter ready-to-drink alcoholic beverages."
+ },
+ {
+  "t": "p",
+  "html": "The year runs January to December. Summer drives the business. April–June is the biggest quarter (₹8,545 cr of revenue in Q2 CY26), while October–December generated only 19% of CY25 revenue."
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex08.png",
+  "caption": "VBL rose 5.5x to its June-2024 peak, then fell 34%"
+ },
+ {
+  "t": "h2",
+  "text": "Industry analysis",
+  "id": "industry-analysis"
+ },
+ {
+  "t": "p",
+  "html": "<b>A large, under-penetrated market.</b> Indian soft drink consumption per head is a fraction of that in China, Mexico or Southeast Asia, so volume growth comes from more people drinking more often rather than from price. Three structural drivers support that: rising incomes in small towns, the spread of electricity and refrigeration, and modern retail and quick commerce. The constraint is affordability, which is why ₹10–20 price points and small packs matter."
+ },
+ {
+  "t": "p",
+  "html": "<b>A duopoly that is becoming a three-way fight.</b> PepsiCo and Coca-Cola have shared the Indian cola market for three decades. Reliance relaunched Campa in 2023 at ₹10 for a 200 ml bottle, about half the incumbents&#x27; price (P04). Campa&#x27;s gross sales passed ₹4,700 cr in FY26, making it the fourth-largest carbonated brand (P03). Coca-Cola&#x27;s bottler, Hindustan Coca-Cola Holdings, filed for an IPO in November; its offer document flags the price competition as a risk (P05)."
+ },
+ {
+  "t": "p",
+  "html": "<b>Weather is the biggest swing factor.</b> A hot, dry summer can add several points to annual volume growth; an early monsoon can take them away. The 2025 season showed this: volume growth slowed to 8.5% in CY25 after a wet April–June, and recovered to 21% in the first nine months of 2026."
+ },
+ {
+  "t": "p",
+  "html": "<b>Input costs move margins.</b> Sugar, PET resin, aluminium cans and glass are the main costs. The shift to low- and no-sugar recipes reduces the exposure to sugar prices but raises the cost of sweeteners. Packaging costs rose in Q3 CY26 and explain part of the gross margin fall."
+ },
+ {
+  "t": "p",
+  "html": "<b>Africa is a growth market with currency risk.</b> Per-head consumption is lower than in India and the formal market is still consolidating. But currencies in Zimbabwe, Zambia and the DRC are volatile, and South Africa is a slower-growing, more competitive market with a powerful Coca-Cola bottler."
+ },
+ {
+  "t": "h2",
+  "text": "Business analysis",
+  "id": "business-analysis"
+ },
+ {
+  "t": "p",
+  "html": "<b>Volume is the main driver.</b> Volumes rose from 425 million unit cases in 2020 to 1,220 million in 2025, a 23% compound growth rate. India accounted for 839 million cases in 2025 and international for 381 million. In the first nine months of 2026 the total reached 1,189 million, up 21%. India grew 22.5% in Q3 to 218 million cases; international grew 40%, of which Twizza added 15 million cases."
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex02.png",
+  "caption": "Volumes have nearly tripled since 2020"
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex04.png",
+  "caption": "Every 2026 quarter grew 17–29% year on year; summer is the biggest quarter"
+ },
+ {
+  "t": "p",
+  "html": "<b>Pricing has added little.</b> Net realisation per case was ₹177 in Q3 CY26, up 2.2%. In India it rose only 0.5%, to ₹170. VBL has prioritised volume and small packs over price, and Campa makes price increases harder. We assume 3% a year in our base case."
+ },
+ {
+  "t": "p",
+  "html": "<b>Margins have peaked for now.</b> EBITDA margin rose from 19.2% in CY21 to 24.1% in CY24, helped by scale, backward integration into preforms, crowns and corrugated boxes, and a richer mix. It slipped to 23.4% in CY25 and to 21.6% in Q3 CY26. We see three causes: a higher share of international volume, where margins are lower; promotional spending to defend share against Campa; and higher packaging costs. Q2 is the high-margin quarter (27.3% in Q2 CY26), because fixed costs are spread over peak volumes."
+ },
+ {
+  "t": "p",
+  "html": "<b>Capital intensity is high.</b> Net fixed assets including work in progress rose from ₹6,808 cr in CY21 to ₹17,030 cr in CY25, a little below annual revenue. Capacity is built ahead of each summer. Management guides to CY27 capex of about ₹1,000 cr in India (a greenfield plant at Suratgarh and new PET lines) and $90–100 mn overseas. We put total capex at 6.0% of revenue in CY27E, down from about 12% in CY24–CY25, falling to 5.5% in the long run."
+ },
+ {
+  "t": "p",
+  "html": "<b>Return on equity is moderate.</b> RoE was about 34% in CY22–CY23 but fell to 16.9% in CY25 after a large equity raise in late 2024. Return on capital employed fell from 29% to 20% over the same period. We forecast RoE rising back to about 18–19% by CY28E as new plants fill up and capex slows."
+ },
+ {
+  "t": "h2",
+  "text": "Competitive positioning",
+  "id": "competitive-positioning"
+ },
+ {
+  "t": "p",
+  "html": "<b>Strengths.</b> VBL&#x27;s moat is distribution: its own plants near consumers, its own trucks and visi-coolers, and coverage of millions of retail outlets. A new entrant can match the price but not, quickly, the cold-chain reach. Its scale also lets it make its own packaging inputs. The PepsiCo franchise in India runs to 2049, and VBL has repeatedly bought PepsiCo&#x27;s remaining territories in India and abroad."
+ },
+ {
+  "t": "p",
+  "html": "<b>Weaknesses.</b> VBL does not own its main brands, so PepsiCo captures much of the brand value through concentrate pricing. It cannot set marketing strategy on its own, and its fortunes depend on how PepsiCo&#x27;s brands do against Coca-Cola&#x27;s and Campa&#x27;s."
+ },
+ {
+  "t": "p",
+  "html": "<b>Campa is the main threat.</b> Reliance combines a ₹10 price point with a large retail network and the willingness to accept losses for years. Its gains so far have come mainly from the cheapest segment and from regional brands, and VBL&#x27;s volumes have kept growing. But the risk is to price: India realisation per case has barely moved for a year. Coca-Cola&#x27;s bottler, about to list, may also compete harder on price."
+ },
+ {
+  "t": "p",
+  "html": "<b>Peers.</b> No listed company does exactly what VBL does. Indian consumer staples are the nearest comparison and trade at much higher multiples: Hindustan Unilever at 44.8x trailing earnings, Nestle India at 63x, Tata Consumer at 67x and United Spirits at 59x. VBL is at 41x, despite three-year profit growth of 25% against 13–23% for the peers. The discount reflects lower returns (RoE of 16% against 31% for HUL and 73% for Nestle), much heavier capital needs and the absence of brand ownership."
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Company",
+    "P/E TTM (x)",
+    "RoE (%)",
+    "OPM (%)",
+    "3-yr sales CAGR (%)",
+    "3-yr profit CAGR (%)"
+   ],
+   [
+    "Varun Beverages",
+    "41.0",
+    "16.4",
+    "23",
+    "18.1",
+    "25.5"
+   ],
+   [
+    "Hindustan Unilever",
+    "44.8",
+    "31.0",
+    "23",
+    "2.0",
+    "14.0"
+   ],
+   [
+    "Nestle India",
+    "63.0",
+    "73.2",
+    "23",
+    "11.0",
+    "13.0"
+   ],
+   [
+    "Tata Consumer",
+    "67.0",
+    "7.4",
+    "14",
+    "14.0",
+    "13.0"
+   ],
+   [
+    "United Spirits",
+    "59.2",
+    "21.0",
+    "18",
+    "6.0",
+    "23.0"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: screener.in (D01, D02), 27-Nov-2026. Different year-ends: VBL December, others March.</i>"
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex05.png",
+  "caption": "VBL has the lowest P/E of its peers and the fastest profit growth"
+ },
+ {
+  "t": "h2",
+  "text": "Historical financial analysis",
+  "id": "historical-financial-analysis"
+ },
+ {
+  "t": "p",
+  "html": "<b>Revenue grew 25% a year from CY21 to CY25,</b> from ₹8,823 cr to ₹21,685 cr. About four-fifths of that came from volume, the rest from price, mix and acquisitions (South Africa from 2024). Net profit grew faster, at 42% a year, from ₹746 cr to ₹3,062 cr, as margins widened and interest costs fell."
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex03.png",
+  "caption": "Revenue tripled since CY19 and the margin rose about three points"
+ },
+ {
+  "t": "p",
+  "html": "<b>CY25 was a pause.</b> Revenue rose only 8.4% and EBITDA 5.2%, as a wet summer hit volumes. Net profit still grew 16%, helped by ₹352 cr of other income on the cash from the equity raise and lower interest costs."
+ },
+ {
+  "t": "p",
+  "html": "<b>9M CY26 is a strong recovery.</b> Revenue rose 23.3% to ₹21,815 cr and EBITDA 19.9% to ₹5,275 cr; net profit rose 15.5% to ₹3,202 cr. Profit grew more slowly than revenue for three reasons: EBITDA margin fell 70 bp to 24.2%, depreciation rose 32% as new plants and Twizza came in, and interest costs rose 41%. Q3 on its own showed revenue up 33% and profit up only 13.5%."
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Rs crore",
+    "CY21",
+    "CY22",
+    "CY23",
+    "CY24",
+    "CY25",
+    "9M CY25",
+    "9M CY26"
+   ],
+   [
+    "Volume (mn cases)",
+    "569",
+    "802",
+    "913",
+    "1,124",
+    "1,220",
+    "981",
+    "1,190"
+   ],
+   [
+    "Revenue",
+    "8,823",
+    "13,173",
+    "16,043",
+    "20,008",
+    "21,685",
+    "17,689",
+    "21,815"
+   ],
+   [
+    "EBITDA",
+    "1,694",
+    "2,863",
+    "3,717",
+    "4,818",
+    "5,070",
+    "4,401",
+    "5,275"
+   ],
+   [
+    "EBITDA margin (%)",
+    "19.2",
+    "21.7",
+    "23.2",
+    "24.1",
+    "23.4",
+    "24.9",
+    "24.2"
+   ],
+   [
+    "Net profit",
+    "746",
+    "1,550",
+    "2,102",
+    "2,634",
+    "3,062",
+    "2,772",
+    "3,202"
+   ],
+   [
+    "Cash from operations",
+    "1,231",
+    "1,790",
+    "2,391",
+    "3,381",
+    "3,509",
+    "",
+    ""
+   ],
+   [
+    "Cash used in investing",
+    "1,008",
+    "1,769",
+    "3,288",
+    "4,311",
+    "2,725",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: screener.in (D01), Q3 CY26 presentation (C01; 9M figures restated for the Kenya acquisition).</i>"
+ },
+ {
+  "t": "p",
+  "html": "<b>Cash flow has lagged profit.</b> Over CY21–CY25 the company generated ₹12,300 cr of operating cash and spent ₹13,100 cr on investments and acquisitions. It funded the gap with debt until 2024, then raised equity. Borrowings fell from ₹5,431 cr in CY23 to ₹2,508 cr in CY25, and net debt is around ₹2,000 cr now. The balance sheet is not a constraint, but the history shows that this growth has needed a great deal of capital."
+ },
+ {
+  "t": "h2",
+  "text": "Forecasts",
+  "id": "forecasts"
+ },
+ {
+  "t": "p",
+  "html": "Our forecasts run to CY35E. The table shows the first five years of the base case."
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Rs crore",
+    "CY25A",
+    "CY26E",
+    "CY27E",
+    "CY28E",
+    "CY29E",
+    "CY30E"
+   ],
+   [
+    "Volume (mn cases)",
+    "1,220",
+    "1,488",
+    "1,712",
+    "1,934",
+    "2,166",
+    "2,405"
+   ],
+   [
+    "Volume growth (%)",
+    "8.5",
+    "22.0",
+    "15.0",
+    "13.0",
+    "12.0",
+    "11.0"
+   ],
+   [
+    "Revenue",
+    "21,685",
+    "27,249",
+    "32,277",
+    "37,567",
+    "43,337",
+    "49,548"
+   ],
+   [
+    "EBITDA",
+    "5,070",
+    "6,077",
+    "7,359",
+    "8,716",
+    "10,184",
+    "11,644"
+   ],
+   [
+    "EBITDA margin (%)",
+    "23.4",
+    "22.3",
+    "22.8",
+    "23.2",
+    "23.5",
+    "23.5"
+   ],
+   [
+    "Net profit",
+    "3,062",
+    "3,442",
+    "4,265",
+    "5,105",
+    "6,020",
+    "6,921"
+   ],
+   [
+    "EPS (Rs)",
+    "9.1",
+    "10.2",
+    "12.6",
+    "15.1",
+    "17.8",
+    "20.5"
+   ],
+   [
+    "Capex",
+    "",
+    "1,799",
+    "1,937",
+    "2,254",
+    "2,514",
+    "2,824"
+   ],
+   [
+    "Free cash flow to firm",
+    "",
+    "2,686",
+    "3,626",
+    "4,375",
+    "5,251",
+    "6,076"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: our estimates (Model_Base).</i>"
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex06.png",
+  "caption": "Base case: EPS compounds about 18% a year to CY30E"
+ },
+ {
+  "t": "p",
+  "html": "<b>Volume.</b> We assume 22% growth in CY26E, consistent with 21% in the first nine months and a Q4 that includes Twizza for the full quarter. Growth slows to 15% in CY27E as Twizza enters the base, then fades by about one point a year to 8% in CY35E."
+ },
+ {
+  "t": "p",
+  "html": "<b>Price.</b> Realisation per case rises 3% a year, a little above the 2.2% of Q3 CY26 and below inflation. We do not assume Campa forces price cuts in the base case."
+ },
+ {
+  "t": "p",
+  "html": "<b>Margin.</b> EBITDA margin falls to 22.3% in CY26E, then recovers gradually to 23.5% by CY29E as international plants fill up and packaging costs normalise. That is still below the 24.1% of CY24. CY26E implies Q4 net profit of ₹240 cr, slightly below the ₹260 cr of Q4 CY25, reflecting higher depreciation."
+ },
+ {
+  "t": "p",
+  "html": "<b>Below EBITDA.</b> Depreciation is 6.0% of revenue in CY26E, falling to 5.3% as the asset base matures. Net other income is 0.4–0.5% of revenue. The tax rate is 24.5% and the payout ratio 20%."
+ },
+ {
+  "t": "p",
+  "html": "<b>Scenarios.</b>"
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "",
+    "Bear",
+    "Base",
+    "Bull"
+   ],
+   [
+    "Volume growth CY27E–CY29E (%)",
+    "8–9",
+    "12–15",
+    "14–17"
+   ],
+   [
+    "Realisation growth (%)",
+    "1–2",
+    "3",
+    "3.5"
+   ],
+   [
+    "EBITDA margin CY29E (%)",
+    "21.5",
+    "23.5",
+    "24.5"
+   ],
+   [
+    "CY28E EPS (Rs)",
+    "11.7",
+    "15.1",
+    "16.3"
+   ],
+   [
+    "Target P/E on CY28E (x)",
+    "30",
+    "35",
+    "38"
+   ],
+   [
+    "Fair value Dec-27 (Rs)",
+    "277",
+    "419",
+    "494"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: our estimates.</i>"
+ },
+ {
+  "t": "p",
+  "html": "The bear case is a price war: Campa and a newly listed Coca-Cola bottler cut prices, VBL matches them, and volume growth halves. The bull case is a series of hot summers and faster growth in Africa, with margins back above their CY24 peak."
+ },
+ {
+  "t": "shots",
+  "idx": [
+   1,
+   2
+  ],
+  "title": "In the model: cost of capital and forecast"
+ },
+ {
+  "t": "h2",
+  "text": "Valuation",
+  "id": "valuation"
+ },
+ {
+  "t": "p",
+  "html": "<b>Method.</b> We value VBL with a 50/50 blend of a discounted cash flow and a forward P/E. The DCF captures what the business is worth from its own cash flows at a market cost of capital. The P/E captures how the market prices Indian consumer growth. Using both makes our assumptions visible: the DCF shows how much of today&#x27;s price depends on a low discount rate, and the P/E shows how much depends on the multiple holding."
+ },
+ {
+  "t": "p",
+  "html": "<b>Cost of capital.</b> We derive the cost of equity from CAPM in two ways and average them, as in our HDFC Bank report:"
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Input",
+    "Value",
+    "Source"
+   ],
+   [
+    "India 10-year G-sec",
+    "7.29%",
+    "R01, 27-Nov-26"
+   ],
+   [
+    "Beta",
+    "1.00",
+    "Our regression: 5-yr 1.05; ex-Mar-26 0.97"
+   ],
+   [
+    "Method A: (rf − default spread 1.87%) + β × total ERP 7.08%",
+    "12.50%",
+    "Damodaran (R02)"
+   ],
+   [
+    "Method B: rf + β × 5.5%",
+    "12.79%",
+    "Practitioner"
+   ],
+   [
+    "<b>Cost of equity</b>",
+    "<b>12.65%</b>",
+    "Average"
+   ],
+   [
+    "Pre-tax cost of debt / tax rate",
+    "8.0% / 24.5%",
+    "Our assumption"
+   ],
+   [
+    "<b>WACC</b> (debt 1.4% of capital)",
+    "<b>12.55%</b>",
+    ""
+   ],
+   [
+    "Terminal growth",
+    "6.0%",
+    "Nominal"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<b>DCF.</b> We discount free cash flow to the firm for CY27E–CY35E to 31-Dec-26, add a Gordon terminal value, and deduct ₹2,000 cr of net debt and ₹170 cr of minority interest. That gives ₹277 per share at Dec-26. We roll it forward one year at the cost of equity, less the CY27E dividend, to get ₹309 at Dec-27. The terminal value is 65% of enterprise value."
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Rs crore",
+    "Base"
+   ],
+   [
+    "PV of FCFF, CY27E–CY35E",
+    "33,533"
+   ],
+   [
+    "PV of terminal value",
+    "62,269"
+   ],
+   [
+    "Enterprise value, Dec-26",
+    "95,802"
+   ],
+   [
+    "Less net debt and minority interest",
+    "2,170"
+   ],
+   [
+    "Equity value, Dec-26",
+    "93,632"
+   ],
+   [
+    "Per share, Dec-26 (Rs)",
+    "277"
+   ],
+   [
+    "<b>DCF value, Dec-27 (Rs)</b>",
+    "<b>309</b>"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: our model (Model_Base).</i>"
+ },
+ {
+  "t": "p",
+  "html": "<b>P/E.</b> We apply 35x to CY28E EPS of ₹15.1, giving ₹528. That multiple is a discount to the staples peers&#x27; 45–67x trailing P/E, reflecting VBL&#x27;s lower returns and higher capital intensity. It is the same multiple Axis Direct uses, but on calendar CY28E rather than Sep-28E EPS."
+ },
+ {
+  "t": "p",
+  "html": "<b>Blend.</b> The 50/50 average is ₹419, which we round to ₹420. That is 33.2x CY27E and 27.7x CY28E EPS. Weighting bear, base and bull 20/60/20 gives ₹406."
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Rs per share",
+    "Bear",
+    "Base",
+    "Bull"
+   ],
+   [
+    "DCF value, Dec-27",
+    "202",
+    "309",
+    "369"
+   ],
+   [
+    "P/E value, Dec-27",
+    "352",
+    "528",
+    "620"
+   ],
+   [
+    "<b>Blended fair value</b>",
+    "<b>277</b>",
+    "<b>419</b>",
+    "<b>494</b>"
+   ],
+   [
+    "Return vs ₹425",
+    "−35%",
+    "−1%",
+    "+16%"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<b>The gap between the two methods is the key issue.</b> Our DCF value is 42% below the P/E value. Put another way, the current price implies a WACC of about 10.4% on our base-case cash flows. With a 7.3% risk-free rate, that is an equity risk premium of about 3%, roughly half the usual assumption for India. The market is paying for growth beyond CY35E, or for much higher long-run returns than we assume, or simply accepts a lower return on high-quality consumer stocks. We give that view half the weight, not all of it."
+ },
+ {
+  "t": "p",
+  "html": "<b>Sensitivity.</b> The blended value ranges from ₹358 to ₹488 across a WACC of 11.55–13.55% and a P/E of 30–40x."
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "WACC \\ P/E",
+    "30x",
+    "32.5x",
+    "35x",
+    "37.5x",
+    "40x"
+   ],
+   [
+    "11.55%",
+    "413",
+    "431",
+    "450",
+    "469",
+    "488"
+   ],
+   [
+    "12.05%",
+    "395",
+    "414",
+    "433",
+    "452",
+    "471"
+   ],
+   [
+    "<b>12.55%</b>",
+    "381",
+    "400",
+    "<b>419</b>",
+    "438",
+    "457"
+   ],
+   [
+    "13.05%",
+    "369",
+    "388",
+    "406",
+    "425",
+    "444"
+   ],
+   [
+    "13.55%",
+    "358",
+    "377",
+    "396",
+    "415",
+    "433"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: our model (Sensitivity tab). Each cell recalculates the DCF.</i>"
+ },
+ {
+  "t": "p",
+  "html": "The DCF alone ranges from ₹242 to ₹434 across a WACC of 11.55–13.55% and terminal growth of 5–7%. Even at the most favourable corner it only just reaches today&#x27;s price."
+ },
+ {
+  "t": "shots",
+  "idx": [
+   3,
+   4,
+   5
+  ],
+  "title": "In the model: DCF and P/E blend, valuation summary and sensitivities"
+ },
+ {
+  "t": "h2",
+  "text": "Brokerage consensus",
+  "id": "brokerage-consensus"
+ },
+ {
+  "t": "p",
+  "html": "<b>All 12 brokers we found are positive on VBL. Their median target is ₹535, 26% above the current price and 28% above our fair value.</b> We count each broker&#x27;s latest dated call only. Four calls came after the Q3 results on 30 October; the other eight date from July, after Q2, when the stock was higher. The post-Q3 median is ₹525."
+ },
+ {
+  "t": "exhibit",
+  "src": "assets/vbl/ex07.png",
+  "caption": "All brokers are buyers; darker bars are calls made after Q3"
+ },
+ {
+  "t": "brokers"
+ },
+ {
+  "t": "p",
+  "html": "<b>Where the Street agrees.</b> Volume growth has recovered strongly, Africa and Twizza add a second engine, the capex cycle is ending, and the stock has de-rated a long way from its 2024 high."
+ },
+ {
+  "t": "p",
+  "html": "<b>Where it disagrees.</b> The July calls, made when the stock was higher, range from ₹490 to ₹629, with a median of ₹557. The four calls after Q3 are tightly grouped at ₹515–540. Targets have come down with the price, and the spread reflects how much each broker allows for margin pressure and Campa. We have read the full notes of only two brokers, so we do not attribute specific views to the rest."
+ },
+ {
+  "t": "p",
+  "html": "<b>Why the targets differ from ours.</b> It is not earnings. Our CY27E EPS of ₹12.6 sits between Motilal Oswal&#x27;s ₹12.4 and Axis Direct&#x27;s ₹12.9. Axis is more optimistic for CY28E (₹16.7 against our ₹15.1). The gap is the method. The table starts from our value and changes one thing at a time:"
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Step",
+    "Fair value (Rs)",
+    "Change"
+   ],
+   [
+    "Our base case (50% DCF at 12.55% WACC + 50% 35x CY28E)",
+    "419",
+    ""
+   ],
+   [
+    "Path A: drop the DCF, value only on 35x CY28E EPS",
+    "528",
+    "+109"
+   ],
+   [
+    "Path B: keep the blend, lower the WACC to 11.0%",
+    "473",
+    "+54"
+   ],
+   [
+    "Path B: lower the WACC to 10.0%",
+    "531",
+    "+58"
+   ]
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<i>Source: our model (engine.py, bridge run).</i>"
+ },
+ {
+  "t": "p",
+  "html": "The broker median of ₹535 matches either a pure P/E approach or a blend at a 10% WACC. Brokers in effect use the first. We think a 10% WACC is too low for a stock with a beta near 1 in a market with a 7.3% risk-free rate, and a pure P/E method does not test whether 35x is justified. That is why we stay with the blend."
+ },
+ {
+  "t": "chart",
+  "kind": "targets"
+ },
+ {
+  "t": "shots",
+  "idx": [
+   6
+  ],
+  "title": "In the model: the Brokers sheet"
+ },
+ {
+  "t": "h2",
+  "text": "Investment thesis",
+  "id": "investment-thesis"
+ },
+ {
+  "t": "p",
+  "html": "<b>Why not Buy.</b> The growth story is intact and the Q3 numbers were strong. But at 33.7x CY27E earnings the price assumes that growth continues for well over a decade at returns the company has not yet shown it can sustain. RoE has been 16–17% for two years, and free cash flow has only recently turned positive. Our DCF needs a 10.4% WACC to reach today&#x27;s price. The bull case offers 16%; the bear case loses 35%."
+ },
+ {
+  "t": "p",
+  "html": "<b>Why not Sell.</b> The stock has already fallen 34% from its June 2024 peak and trades below its staples peers despite growing faster. Our earnings forecasts are in line with consensus, and the P/E half of our valuation gives ₹528. A Sell would require us to believe that Campa will damage pricing, which has not yet happened."
+ },
+ {
+  "t": "p",
+  "html": "<b>What the market is pricing.</b> At ₹425, a buyer pays about 28x CY28E EPS. On our base case that delivers an annual return roughly equal to earnings growth if the multiple holds, and less if it compresses towards the roughly 20x CY28E that our DCF supports. The asymmetry is the issue, not the quality of the company."
+ },
+ {
+  "t": "p",
+  "html": "<b>Our view in one line:</b> an excellent operator at a full price. We would buy below about ₹365."
+ },
+ {
+  "t": "h2",
+  "text": "Key risks",
+  "id": "key-risks"
+ },
+ {
+  "t": "p",
+  "html": "<b>Upside risks to our Neutral view</b>"
+ },
+ {
+  "t": "list",
+  "kind": "bullet",
+  "items": [
+   "Another hot summer in 2027, which could lift volume growth well above our 15%.",
+   "Faster margin recovery as international plants reach scale and packaging costs ease.",
+   "Successful launches in ready-to-drink alcoholic beverages through KIVA Spirits, or new snack and distribution deals in Africa.",
+   "A sector re-rating: if Indian consumer multiples rise further, the P/E half of our valuation rises with them."
+  ]
+ },
+ {
+  "t": "p",
+  "html": "<b>Downside risks</b>"
+ },
+ {
+  "t": "list",
+  "kind": "bullet",
+  "items": [
+   "<b>Price war.</b> Campa at ₹10 and a newly listed Coca-Cola bottler could force price cuts. A 1% fall in realisation with no volume gain cuts EBITDA by about 4%.",
+   "<b>Weather.</b> An early or heavy monsoon can cut a year&#x27;s volume growth by several points, as in 2025.",
+   "<b>PepsiCo dependence.</b> VBL depends on PepsiCo for brands, concentrate and territory. A change in concentrate pricing or the franchise terms would hit returns directly.",
+   "<b>Africa.</b> Currency devaluation in Zimbabwe, Zambia or the DRC, or tougher competition in South Africa.",
+   "<b>Regulation.</b> Higher taxes on sugary drinks, or plastic packaging rules.",
+   "<b>Governance.</b> Promoter-group related-party transactions and a history of acquisitions within the group require monitoring."
+  ]
+ },
+ {
+  "t": "h2",
+  "text": "Catalysts",
+  "id": "catalysts"
+ },
+ {
+  "t": "table",
+  "rows": [
+   [
+    "Timing",
+    "Event",
+    "Why it matters"
+   ],
+   [
+    "Feb-27",
+    "Q4 CY26 results and CY27 guidance",
+    "Margin trend; capex plan; India realisation"
+   ],
+   [
+    "Mar–Jun 27",
+    "Summer season",
+    "Weather and Campa&#x27;s summer pricing determine CY27 volume"
+   ],
+   [
+    "H1 CY27",
+    "Hindustan Coca-Cola Holdings listing",
+    "Signals how aggressively the second bottler will compete"
+   ],
+   [
+    "Jul-27",
+    "Q2 CY27 results",
+    "Peak-quarter volume and margin"
+   ],
+   [
+    "CY27",
+    "End of capex cycle",
+    "Free cash flow should rise sharply if capex falls to ~6% of sales"
+   ],
+   [
+    "CY27",
+    "KIVA Spirits launch",
+    "First evidence of a new category"
+   ]
+  ]
+ },
+ {
+  "t": "h2",
+  "text": "Conclusion and sources",
+  "id": "conclusion-and-sources"
+ },
+ {
+  "t": "p",
+  "html": "Varun Beverages is a well-run business in a growing market, and its 2026 recovery has been convincing. Our forecasts are broadly in line with the Street. We part company with the brokers over valuation: a 35x forward multiple is a judgement about the long-term returns of Indian consumer growth, and we test that judgement with a DCF. On our base case the DCF gives ₹309, the P/E ₹528 and the blend ₹420, against a price of ₹425."
+ },
+ {
+  "t": "p",
+  "html": "<b>We initiate with a Neutral stance and a Dec-27 fair value of ₹420.</b> We would turn positive below about ₹365, or on evidence that margins and pricing are holding up against Campa. We would turn negative on signs of a price war or a capex overrun."
+ },
+ {
+  "t": "p",
+  "html": "<b>Sources.</b> Company: Q3 CY26 presentation, press release and earnings call (C01–C04). Data: screener.in (D01, D02); Yahoo Finance (M01); Trading Economics (R01); Damodaran (R02). Brokers: Axis Direct result update (B01); Motilal Oswal (B02); NDTV Profit (P01) and Business Today (P02) for other calls. Industry: Knowledge Sourcing (P03), ET BrandEquity (P04), New Indian Express (P05). Full links are in the Sources tab of the model. Broker reports are cited, not reproduced."
+ },
+ {
+  "t": "p",
+  "html": "<i>This report is an educational exercise by Raghav, an M.Sc. Economics student at BITS Pilani. It is not investment advice. Prices as of 27-Nov-2026.</i>"
+ }
+]
