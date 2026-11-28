@@ -1,0 +1,7 @@
+{
+  "NIFTYBANK": {"name": "Nifty Bank", "yahoo": "^NSEBANK"},
+  "NIFTYFMCG": {"name": "Nifty FMCG", "yahoo": "^CNXFMCG"},
+  "NIFTY50": {"name": "Nifty 50", "yahoo": "^NSEI"},
+  "HDFCBANK": {"name": "HDFC Bank", "yahoo": "HDFCBANK.NS"},
+  "VBL": {"name": "Varun Beverages", "yahoo": "VBL.NS"}
+}

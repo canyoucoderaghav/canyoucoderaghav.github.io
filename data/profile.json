@@ -1,0 +1,80 @@
+{
+  "name": "Raghav Mundra",
+  "kicker": "BITSian · Economics + Computer Science · CFA Level II cleared, pursuing Level III",
+  "role_line": "Equity research · valuation · markets",
+  "summary": [
+    "I am a final-year dual-degree student at BITS Pilani (M.Sc. (Hons.) Economics and B.E. Computer Science), currently interning in Counterparty Portfolio Management at Morgan Stanley, Mumbai.",
+    "I have cleared CFA Levels I and II and hold the NISM Series XV Research Analyst certification. My independent work is equity research: initiation reports with live Excel models on HDFC Bank and Varun Beverages, each reconciled against twelve brokers' targets.",
+    "I am interested in equity research, investment banking and investment roles from July 2027."
+  ],
+  "email": "raghavmundra.work@gmail.com",
+  "phone": "+91-7891045848",
+  "location": "Mumbai, India",
+  "linkedin": "https://www.linkedin.com/in/raghavbitsp/",
+  "github": "https://github.com/canyoucoderaghav",
+  "resume": "files/Raghav_Mundra_Resume.pdf",
+  "photo": "assets/raghav.jpg",
+  "figures": [
+    {"value": "2", "label": "initiation reports"},
+    {"value": "24", "label": "broker calls tracked"},
+    {"value": "4,400+", "label": "live formulas across two models"},
+    {"value": "L2", "label": "CFA cleared, Aug 2026"}
+  ],
+  "process": [
+    {"title": "Sources", "text": "Annual reports, investor presentations, filings and every broker call I can date, each logged in a source index."},
+    {"title": "Model", "text": "Live-formula Excel: forecasts, valuation, scenarios and two-way sensitivities."},
+    {"title": "Check", "text": "Every model output re-computed by a separate Python engine before it is used."},
+    {"title": "Report", "text": "An initiation note that leads with the finding and bridges my value to the Street's."},
+    {"title": "Track", "text": "Calls measured against the sector index at 1, 3, 6 and 12 months, updated monthly."}
+  ],
+  "experience": [
+    {"org": "Morgan Stanley, Mumbai", "role": "Counterparty Portfolio Management Intern, Fixed Income", "dates": "Jul 2026 – Present", "points": [
+      "Monitor day-on-day exposure moves for hedge fund clients across rates, FX and credit, escalating breaches to New York Sales.",
+      "Quantify Morgan Stanley's downgrade impact by notch: total downgrade cost, termination losses and lost rehypothecation.",
+      "Propose and remediate thresholds for breaching counterparties by assessing hedge funds' multi-year performance and strategy.",
+      "Support new-trade Independent Amount reviews, analysing CSA terms, IM/IA, collateral mechanics and margin exceptions.",
+      "Automated multi-system risk reporting for senior stakeholders in Python with validation checks, saving ~15 hours a week."]},
+    {"org": "Consulting & Beyond, Chennai", "role": "Financial Analytics Intern", "dates": "May 2024 – Jul 2024", "points": [
+      "Diagnosed ₹2.3–2.6 Cr of excess inventory across 20+ outlets using sales, procurement and working-capital analysis.",
+      "Built Excel/VBA cash-cycle and reorder models, releasing ₹1.0–1.2 Cr of liquidity, lifting turnover 15–20% and cutting costs 6–8%."]}
+  ],
+  "projects": [
+    {"title": "Independent Equity Research: HDFC Bank & Varun Beverages", "dates": "Nov 2026", "link": "#research", "points": [
+      "Two initiation reports (14 and 12 pages) with 12-month fair values and bull/bear scenarios.",
+      "Live Excel models: three-stage residual income + SOTP for HDFC Bank; 10-year DCF blended with forward P/E for VBL.",
+      "Bridged fair values to 12 brokers' targets: EPS within ~2% of consensus; the 7–28% gap came from cost of equity and method."]},
+    {"title": "Fundamental Valuation & Peer Benchmarking: Johnson & Johnson", "dates": "May 2025 – Nov 2025", "points": [
+      "10-year unlevered DCF estimating intrinsic value at $189 a share against a $208 market price.",
+      "Stress-tested WACC, terminal growth and leverage across 150+ scenarios; peer benchmarking framed a $180–200 range."]},
+    {"title": "Earnings Surprise & Systematic Strategy Research: Indian Consumer Sector", "dates": "Nov 2025 – Feb 2026", "points": [
+      "Modelled earnings surprises for 25+ companies using FactSet and Python (80–83% accuracy, 0.71–0.74 AUC).",
+      "Documented ~6% quarterly post-earnings drift; backtested a drift strategy with 5–7% alpha and a 68% win rate."]},
+    {"title": "Project Finance Modelling: 100 MW Utility-Scale Solar Asset", "dates": "Jan 2025 – May 2025", "points": [
+      "Project finance model deriving ~15% sponsor IRR and 1.32x DSCR under base-case tariff and generation.",
+      "70:30 debt-equity amortisation, covenant headroom tests, and tariff, PLF and refinancing sensitivities."]},
+    {"title": "Portfolio Construction & Optimisation: Indian Equities", "dates": "May 2025 – Nov 2025", "points": [
+      "Value, beta and minimum-variance portfolios across 15–20 equities in five sectors via Markowitz optimisation.",
+      "Improved Sharpe 20–25% and cut volatility 13–16% versus benchmark through correlation-based diversification."]}
+  ],
+  "leadership": [
+    {"role": "Teaching Assistant, Derivatives & Risk Management", "org": "BITS Pilani", "dates": "Aug 2025 – Dec 2025", "text": "Taught 750+ students across derivatives and risk tutorials, financial-modelling walkthroughs and SQL coursework."},
+    {"role": "Event Coordinator, Economics & Finance Association", "org": "APOGEE, BITS Pilani", "dates": "Dec 2022 – Dec 2023", "text": "Secured ₹1–1.5 lakh of sponsorship across 3+ events and led a 1,000+ participant stock-market simulation."}
+  ],
+  "education": [
+    {"title": "BITS Pilani", "detail": "M.Sc. (Hons.) Economics & B.E. Computer Science (dual degree)", "dates": "Oct 2022 – Jul 2027", "note": "CGPA 7.73/10 · Finance GPA 9.8/10"}
+  ],
+  "credentials": [
+    {"title": "CFA Level II", "detail": "Cleared Aug 2026"},
+    {"title": "CFA Level I", "detail": "Cleared Nov 2025"},
+    {"title": "NISM Series XV", "detail": "Research Analyst certification"}
+  ],
+  "skills": [
+    ["Research", "Financial statement analysis, earnings forecasting, peer benchmarking, initiation-style write-ups"],
+    ["Valuation & modelling", "DCF, residual income, trading comps, three-statement forecasting, project finance (IRR, DSCR), sensitivity analysis"],
+    ["Tools", "Excel (modelling, VBA, Solver), PowerPoint, Bloomberg, FactSet, Python (NumPy, Pandas, SciPy), SQL"],
+    ["Coursework", "Corporate Finance; Business Analysis & Valuation; Security Analysis & Portfolio Management; Derivatives & Risk Management; Applied Econometrics"]
+  ],
+  "upcoming": [
+    {"title": "Next initiation in progress", "text": "A third company is being researched with the same process. Coverage will appear here when the report is complete."}
+  ]
+}

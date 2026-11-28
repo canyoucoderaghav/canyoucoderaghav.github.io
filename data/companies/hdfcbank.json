@@ -1,0 +1,829 @@
+{
+  "id": "hdfcbank",
+  "order": 1,
+  "name": "HDFC Bank",
+  "ticker": "HDFCBANK",
+  "price_file": "HDFCBANK",
+  "sector": "Private-sector bank",
+  "year_end": "March (FY)",
+  "benchmarks": [
+    "NIFTYBANK",
+    "NIFTY50"
+  ],
+  "initiation": {
+    "date": "2026-11-28",
+    "ref_price": 857.25,
+    "ref_price_date": "2026-11-27",
+    "fair_value": 880,
+    "value_date": "Dec-27",
+    "upside15_level": 765
+  },
+  "headline": "A sound franchise at a fair price: November's 24% rally has used up most of the upside",
+  "one_liner": "Earnings in line with the Street; the gap to broker targets is cost of equity and subsidiary valuation, not forecasts.",
+  "method": "Three-stage residual income for the standalone bank, plus listed and unlisted subsidiaries at market value less a 20% holding discount",
+  "scenarios": [
+    {
+      "name": "Bear",
+      "value": 602,
+      "weight": 0.2,
+      "note": "Credit cycle in SME and unsecured loans; NIM stuck near 3.0%; long-run RoE 13.5%"
+    },
+    {
+      "name": "Base",
+      "value": 879,
+      "weight": 0.6,
+      "note": "NIM recovers to 3.25% by FY31; credit cost 0.55%; long-run RoE 16%"
+    },
+    {
+      "name": "Bull",
+      "value": 1084,
+      "weight": 0.2,
+      "note": "NIM to 3.35%; credit cost 0.45%; long-run RoE back at pre-merger 17.5%"
+    }
+  ],
+  "prob_weighted": 865,
+  "key_stats": [
+    {
+      "label": "Cost of equity",
+      "value": "12.33%",
+      "note": "CAPM, two methods averaged"
+    },
+    {
+      "label": "Long-run RoE",
+      "value": "16.0%",
+      "note": "vs 17–18% pre-merger"
+    },
+    {
+      "label": "Implied P/B",
+      "value": "1.80x",
+      "note": "Dec-27E core book"
+    },
+    {
+      "label": "FY28E EPS",
+      "value": "₹60.4",
+      "note": "consensus ₹61.7 (−2%)"
+    }
+  ],
+  "thesis": [
+    {
+      "title": "The merger reset returns",
+      "text": "RoE was 16–18% for a decade and fell to 14.3% in FY26. A 28% mortgage book, inherited HDFC Ltd borrowings and a 96% loan-to-deposit ratio explain most of it. I see RoE recovering to 15.5% by FY31 and 16% in the long run, short of pre-merger levels."
+    },
+    {
+      "title": "Earnings match consensus",
+      "text": "FY28E EPS of ₹60.4 is 2% below the ₹61.7 average of the three full broker reports. The ₹945 broker median is 7% above my value; subsidiary valuation (₹23) and about 0.3 pt of cost of equity explain the whole gap."
+    },
+    {
+      "title": "The rally has used up the upside",
+      "text": "At the end-October price of ₹693 my value offered 27% upside; at ₹857 it offers 3%. Bull +26%, bear −30%, and the 20/60/20 weighting gives ₹865, close to today's price."
+    }
+  ],
+  "view_triggers": {
+    "positive": "Price below about ₹765, or two quarters of NIM above 3.3% with the LDR below 92%.",
+    "negative": "CASA ratio below 30%, or credit cost above 0.7%."
+  },
+  "overview": "India's largest private-sector bank: ₹45.8 tn of assets, 9,706 branches and 103.6 mn customers (Sep-26). It absorbed its parent HDFC Ltd in July 2023, adding about ₹6 tn of mortgages and the borrowings behind them. Widely held with no promoter: FIIs 39.4%, domestic institutions 43.4%. Five subsidiaries (HDB Financial, HDFC Life, HDFC AMC, HDFC ERGO, HDFC Securities) are worth ₹123 a share gross. Anup Bagchi became MD & CEO on 27-Oct-2026.",
+  "summary_table": {
+    "unit": "₹ bn / ₹ per share",
+    "cols": [
+      "FY25A",
+      "FY26A",
+      "FY27E",
+      "FY28E",
+      "FY29E"
+    ],
+    "rows": [
+      [
+        "Net interest income",
+        "1,226.7",
+        "1,286.9",
+        "1,418.7",
+        "1,648.5",
+        "1,915.4"
+      ],
+      [
+        "Pre-provision profit",
+        "1,001.3",
+        "1,185.6",
+        "1,214.0",
+        "1,416.0",
+        "1,656.4"
+      ],
+      [
+        "Net profit",
+        "673.5",
+        "746.7",
+        "811.2",
+        "931.4",
+        "1,078.0"
+      ],
+      [
+        "EPS (₹)",
+        "44.0",
+        "48.5",
+        "52.6",
+        "60.4",
+        "69.9"
+      ],
+      [
+        "Book value per share (₹)",
+        "328",
+        "366",
+        "405",
+        "451",
+        "504"
+      ],
+      [
+        "RoA (%)",
+        "1.79",
+        "1.80",
+        "1.74",
+        "1.76",
+        "1.79"
+      ],
+      [
+        "RoE (%)",
+        "14.3",
+        "14.0",
+        "13.7",
+        "14.1",
+        "14.6"
+      ],
+      [
+        "P/E at ₹857 (x)",
+        "19.5",
+        "17.7",
+        "16.3",
+        "14.2",
+        "12.3"
+      ],
+      [
+        "P/B at ₹857 (x)",
+        "2.61",
+        "2.34",
+        "2.12",
+        "1.90",
+        "1.70"
+      ]
+    ],
+    "note": "RoA and RoE on average balances. Per-share data adjusted for the Aug-2025 1:1 bonus."
+  },
+  "charts": {
+    "earnings": {
+      "label": "EPS (₹)",
+      "periods": [
+        "FY25",
+        "FY26",
+        "FY27E",
+        "FY28E",
+        "FY29E",
+        "FY30E",
+        "FY31E"
+      ],
+      "values": [
+        44.0,
+        48.5,
+        52.6,
+        60.4,
+        69.9,
+        81.2,
+        93.4
+      ],
+      "first_forecast": 2
+    },
+    "returns": {
+      "label": "RoE (%)",
+      "periods": [
+        "FY25",
+        "FY26",
+        "FY27E",
+        "FY28E",
+        "FY29E",
+        "FY30E",
+        "FY31E"
+      ],
+      "values": [
+        14.3,
+        14.0,
+        13.7,
+        14.1,
+        14.6,
+        15.2,
+        15.5
+      ],
+      "first_forecast": 2
+    }
+  },
+  "history_table": {
+    "unit": "₹ bn",
+    "cols": [
+      "FY23",
+      "FY24",
+      "FY25",
+      "FY26",
+      "H1 FY27"
+    ],
+    "rows": [
+      [
+        "Net interest income",
+        "868.4",
+        "1,085.3",
+        "1,226.7",
+        "1,286.9",
+        "681.5"
+      ],
+      [
+        "Net profit",
+        "441.1",
+        "608.1",
+        "673.5",
+        "746.7",
+        "385.7"
+      ],
+      [
+        "NII / avg assets",
+        "–",
+        "3.57%",
+        "3.26%",
+        "3.11%",
+        "3.05%*"
+      ],
+      [
+        "Cost / income",
+        "40.4%",
+        "40.2%",
+        "40.5%",
+        "38.0%",
+        "39.1%"
+      ],
+      [
+        "Credit cost",
+        "–",
+        "1.15%",
+        "0.46%",
+        "0.84%",
+        "0.43%*"
+      ],
+      [
+        "RoE (reported)",
+        "17.4%",
+        "16.1%",
+        "14.6%",
+        "14.3%",
+        "13.5%"
+      ],
+      [
+        "Loan-to-deposit",
+        "85.0%",
+        "104.4%",
+        "96.5%",
+        "94.6%",
+        "96.0%"
+      ],
+      [
+        "CASA ratio",
+        "44.4%",
+        "38.2%",
+        "35.0%",
+        "34.0%",
+        "32.0%"
+      ]
+    ],
+    "note": "*Annualised. FY24 ratios distorted by the mid-year merger."
+  },
+  "drivers": {
+    "cols": [
+      "FY27E",
+      "FY28E",
+      "FY29E",
+      "FY30E",
+      "FY31E"
+    ],
+    "rows": [
+      [
+        "Loan growth",
+        "16.0%",
+        "14.0%",
+        "14.0%",
+        "13.5%",
+        "13.0%",
+        "LDR caps growth near deposit growth"
+      ],
+      [
+        "Deposit growth",
+        "17.0%",
+        "14.5%",
+        "14.0%",
+        "13.5%",
+        "13.0%",
+        "FCNR boost in FY27, then 2–3 pts above system"
+      ],
+      [
+        "NII / avg assets",
+        "3.05%",
+        "3.12%",
+        "3.18%",
+        "3.22%",
+        "3.25%",
+        "Q2 trough; repo pass-through; borrowings run off"
+      ],
+      [
+        "Opex / avg assets",
+        "1.64%",
+        "1.62%",
+        "1.60%",
+        "1.58%",
+        "1.56%",
+        "Branch maturity, flat headcount"
+      ],
+      [
+        "Credit cost",
+        "0.44%",
+        "0.50%",
+        "0.55%",
+        "0.55%",
+        "0.55%",
+        "Normalises as SME and unsecured loans season"
+      ]
+    ]
+  },
+  "peers": {
+    "cols": [
+      "P/B (x)",
+      "P/E TTM (x)",
+      "RoA FY26",
+      "RoE FY26",
+      "GNPA Sep-26"
+    ],
+    "rows": [
+      [
+        "HDFC Bank",
+        "2.28",
+        "17.3",
+        "1.80%",
+        "14.0%",
+        "1.11%"
+      ],
+      [
+        "ICICI Bank",
+        "3.20",
+        "20.9",
+        "2.23%",
+        "15.9%",
+        "1.20%"
+      ],
+      [
+        "Kotak Mahindra Bank",
+        "3.40",
+        "31.5",
+        "1.90%",
+        "11.1%",
+        "1.04%"
+      ],
+      [
+        "Axis Bank",
+        "1.98",
+        "15.6",
+        "1.40%",
+        "12.7%",
+        "1.16%"
+      ],
+      [
+        "State Bank of India",
+        "1.73",
+        "13.1",
+        "1.12%",
+        "16.2%",
+        "1.39%"
+      ]
+    ],
+    "note": "screener.in standalone data; prices at 27-Nov-2026."
+  },
+  "valuation_build": {
+    "rows": [
+      [
+        "Book value at Mar-27E",
+        "404.7"
+      ],
+      [
+        "PV of residual income, FY28–31E",
+        "48.9"
+      ],
+      [
+        "PV of residual income, fade FY32–41E",
+        "112.9"
+      ],
+      [
+        "PV of terminal value",
+        "171.4"
+      ],
+      [
+        "Equity value at Mar-27",
+        "737.8"
+      ],
+      [
+        "Rolled forward to Dec-27, less Jun-27 dividend",
+        "790.0"
+      ],
+      [
+        "Add: net subsidiary value",
+        "89.3"
+      ],
+      [
+        "Dec-27 fair value",
+        "879.3"
+      ]
+    ],
+    "unit": "₹ per share"
+  },
+  "capm": [
+    [
+      "Risk-free",
+      "7.29% G-sec less 1.87% default spread = 5.42%",
+      "7.29% G-sec"
+    ],
+    [
+      "Beta (normalised)",
+      "0.95",
+      "0.95"
+    ],
+    [
+      "Equity risk premium",
+      "7.08% (India total ERP)",
+      "5.5% over G-sec"
+    ],
+    [
+      "Cost of equity",
+      "12.15%",
+      "12.52%"
+    ]
+  ],
+  "capm_used": "12.33% (average of the two)",
+  "sensitivity": {
+    "title": "Fair value (₹): cost of equity vs terminal growth",
+    "row_label": "k",
+    "col_label": "g",
+    "cols": [
+      "5.0%",
+      "5.5%",
+      "6.0%",
+      "6.5%",
+      "7.0%"
+    ],
+    "rows": [
+      [
+        "11.33%",
+        1007,
+        1037,
+        1073,
+        1116,
+        1169
+      ],
+      [
+        "11.83%",
+        919,
+        941,
+        967,
+        998,
+        1036
+      ],
+      [
+        "12.33%",
+        844,
+        860,
+        879,
+        901,
+        928
+      ],
+      [
+        "12.83%",
+        779,
+        791,
+        805,
+        821,
+        839
+      ],
+      [
+        "13.33%",
+        723,
+        731,
+        741,
+        752,
+        765
+      ]
+    ],
+    "base": [
+      2,
+      2
+    ]
+  },
+  "brokers": [
+    {
+      "broker": "Bernstein",
+      "date": "2026-10-18",
+      "rating": "Outperform",
+      "tp": 1150,
+      "basis": "Press"
+    },
+    {
+      "broker": "Morgan Stanley",
+      "date": "2026-10-05",
+      "rating": "Overweight",
+      "tp": 1025,
+      "basis": "Press, pre-results"
+    },
+    {
+      "broker": "Deven Choksey",
+      "date": "2026-10-27",
+      "rating": "Buy",
+      "tp": 981,
+      "basis": "Trendlyne listing"
+    },
+    {
+      "broker": "JPMorgan",
+      "date": "2026-10-18",
+      "rating": "Overweight",
+      "tp": 970,
+      "basis": "Press"
+    },
+    {
+      "broker": "Axis Direct",
+      "date": "2026-10-19",
+      "rating": "Buy",
+      "tp": 950,
+      "basis": "1.7x Sep-28E core ABV + subs",
+      "eps": 64.3
+    },
+    {
+      "broker": "Prabhudas Lilladher",
+      "date": "2026-10-18",
+      "rating": "Buy",
+      "tp": 950,
+      "basis": "1.9x Sep-28 core ABV + SOTP",
+      "eps": 61.1
+    },
+    {
+      "broker": "Nomura",
+      "date": "2026-10-18",
+      "rating": "Buy",
+      "tp": 940,
+      "basis": "Press"
+    },
+    {
+      "broker": "ICICI Direct",
+      "date": "2026-10-20",
+      "rating": "Buy",
+      "tp": 925,
+      "basis": "~1.8x FY28E BV + ₹118 subs",
+      "eps": 59.7
+    },
+    {
+      "broker": "Motilal Oswal",
+      "date": "2026-10-18",
+      "rating": "Buy",
+      "tp": 925,
+      "basis": "Press"
+    },
+    {
+      "broker": "Citi",
+      "date": "2026-10-18",
+      "rating": "Buy",
+      "tp": 880,
+      "basis": "Press"
+    },
+    {
+      "broker": "Jefferies",
+      "date": "2026-10-18",
+      "rating": "Buy",
+      "tp": 880,
+      "basis": "Press"
+    },
+    {
+      "broker": "Goldman Sachs",
+      "date": "2026-10-18",
+      "rating": "Buy",
+      "tp": 861,
+      "basis": "Press"
+    }
+  ],
+  "eps_label": "FY28E EPS",
+  "our_eps": 60.4,
+  "broker_view": {
+    "agree": "NIM bottomed in Q2 FY27, loan growth is picking up through retail and SME, asset quality is clean and the new CEO removes an overhang.",
+    "disagree": "Bulls (Bernstein, Morgan Stanley) look for a re-rating as merger effects fade. The cautious end (Goldman Sachs, Citi, Jefferies) sees deposit mobilisation and a falling LCR as the limit on growth."
+  },
+  "bridge": [
+    {
+      "step": "My base case (CoE 12.33%, long-run RoE 16%)",
+      "value": 879
+    },
+    {
+      "step": "Subsidiaries valued broker-style",
+      "value": 902
+    },
+    {
+      "step": "Cost of equity 12.0%",
+      "value": 959
+    },
+    {
+      "step": "Long-run RoE 16.5%",
+      "value": 996
+    }
+  ],
+  "bridge_note": "The broker median of ₹945 falls between the second and third steps.",
+  "risks": {
+    "up": [
+      "Faster NIM recovery as EBLR loans reprice ahead of deposits",
+      "A fall in the 10-year G-sec to 6.75% (about +₹90)",
+      "A credible plan from the new CEO for 17%+ RoE",
+      "Listing or stake sale of HDFC ERGO or HDFC Securities",
+      "Passive and FII flows into the largest index weight"
+    ],
+    "down": [
+      "Credit cycle in fast-growing business banking and unsecured retail",
+      "CASA below 30%; LCR already near the bottom of its range",
+      "ECL provisioning and priority-sector rules",
+      "New CEO and retiring wholesale deputy MD at the same time"
+    ]
+  },
+  "catalysts": [
+    [
+      "4-Dec-2026",
+      "RBI policy",
+      "A second repo hike helps NIM but raises the cost of equity"
+    ],
+    [
+      "Mid-Jan-2027",
+      "Q3 FY27 results",
+      "NIM ≥ 3.2% and CASA stabilising; FY27E needs ₹425 bn of H2 profit"
+    ],
+    [
+      "Q4 FY27",
+      "CEO strategy update",
+      "RoE target, capital return, retail vs corporate mix"
+    ],
+    [
+      "Apr-2027",
+      "Q4 FY27 results and dividend",
+      "LDR, LCR, payout ratio, FY28 guidance"
+    ]
+  ],
+  "files": {
+    "pdf": "files/HDFC_Bank_Initiation.pdf",
+    "model": "files/HDFC_Bank_Model.xlsx",
+    "doc": ""
+  },
+  "report_pages": 14,
+  "sources": [
+    "HDFC Bank Q2 FY27 investor presentation (17-Oct-2026); integrated annual report FY26",
+    "screener.in: HDFC Bank standalone financials; ICICI, Axis, Kotak and SBI peer pages",
+    "Broker result updates read in full: ICICI Direct, Axis Direct, Prabhudas Lilladher (Oct-2026); Nirmal Bang (historical actuals)",
+    "Press coverage of broker calls: Moneycontrol, Business Today, Economic Times; Trendlyne listings",
+    "RBI MPC press release (7-Oct-2026); Trading Economics (10Y yield); Damodaran country risk premiums (Jan-2026)",
+    "Prices: Yahoo Finance (HDFCBANK.NS, ^NSEBANK, ^NSEI)"
+  ],
+  "pitch": "HDFC Bank's franchise is intact, but the 2023 merger reset its returns. My earnings match the Street; my value is lower because I use a 12.3% cost of equity and deduct the book cost of the subsidiaries. After November's rally, the price already reflects the recovery I expect.",
+  "model_shots": [
+    {
+      "src": "assets/hdfcbank/model-1.png",
+      "title": "Assumptions: cost of equity, built two ways",
+      "caption": "Yellow cells are the levers. ① Damodaran local-currency CAPM, ② practitioner CAPM, ③ their average, ④ the rate used everywhere downstream; an override cell lets you test another."
+    },
+    {
+      "src": "assets/hdfcbank/model-2.png",
+      "title": "Model_Base: drivers to statements",
+      "caption": "① Drivers pulled from Assumptions, ② balance sheet with borrowings as the balancing item, ③ income statement, ④ per-share data and ratios, FY26A–FY31E. Bull and bear sheets are identical in structure."
+    },
+    {
+      "src": "assets/hdfcbank/model-3.png",
+      "title": "Model_Base: three-stage residual income",
+      "caption": "① FY28–31E explicit residual income, ② ten-year linear fade of book growth and RoE to their long-run levels, ③ terminal value, ④ the implied-dividend (DDM) check that reconciles to the same value."
+    },
+    {
+      "src": "assets/hdfcbank/model-4.png",
+      "title": "Valuation: summary across scenarios",
+      "caption": "① Core bank value, ② net subsidiary value, ③ probability-weighted value, ④ the cost of equity today's price implies, ⑤ built-in checks (DDM minus RI = 0 in every case)."
+    },
+    {
+      "src": "assets/hdfcbank/model-5.png",
+      "title": "Sensitivity: every cell re-runs the model",
+      "caption": "① Cost of equity vs terminal growth, ② cost of equity vs long-run RoE. Each cell recomputes the full three-stage valuation, not a shortcut."
+    },
+    {
+      "src": "assets/hdfcbank/model-6.png",
+      "title": "Brokers: the Street on the same page",
+      "caption": "① Latest call per broker with its source code, ② my base case on the same basis, ③ consensus statistics, ④ my EPS against the mean of the full reports."
+    }
+  ],
+  "report_previews": [
+    {
+      "src": "assets/hdfcbank/report-01.jpg",
+      "caption": "p1: Summary, fair value and stock data"
+    },
+    {
+      "src": "assets/hdfcbank/report-02.jpg",
+      "caption": "p2: Key financials and company overview"
+    },
+    {
+      "src": "assets/hdfcbank/report-03.jpg",
+      "caption": "p3: Industry and price performance"
+    },
+    {
+      "src": "assets/hdfcbank/report-04.jpg",
+      "caption": "p4: Business: deposits, lending and margins"
+    },
+    {
+      "src": "assets/hdfcbank/report-05.jpg",
+      "caption": "p5: Competitive positioning"
+    },
+    {
+      "src": "assets/hdfcbank/report-06.jpg",
+      "caption": "p6: Historical financial analysis"
+    },
+    {
+      "src": "assets/hdfcbank/report-07.jpg",
+      "caption": "p7: Returns, capital and asset quality"
+    },
+    {
+      "src": "assets/hdfcbank/report-08.jpg",
+      "caption": "p8: Forecasts"
+    },
+    {
+      "src": "assets/hdfcbank/report-09.jpg",
+      "caption": "p9: Valuation"
+    },
+    {
+      "src": "assets/hdfcbank/report-10.jpg",
+      "caption": "p10: Brokerage consensus and bridge"
+    },
+    {
+      "src": "assets/hdfcbank/report-11.jpg",
+      "caption": "p11: Investment thesis"
+    },
+    {
+      "src": "assets/hdfcbank/report-12.jpg",
+      "caption": "p12: Risks and catalysts"
+    },
+    {
+      "src": "assets/hdfcbank/report-13.jpg",
+      "caption": "p13: Appendix: financial summary"
+    },
+    {
+      "src": "assets/hdfcbank/report-14.jpg",
+      "caption": "p14: Conclusion, sources and disclaimer"
+    }
+  ],
+  "workbook": {
+    "formulas": 3459,
+    "sheets": [
+      {
+        "name": "README",
+        "what": "How the workbook is laid out"
+      },
+      {
+        "name": "Historical",
+        "what": "Reported financials and ratios"
+      },
+      {
+        "name": "Assumptions",
+        "what": "Every input and scenario driver"
+      },
+      {
+        "name": "Model_Base",
+        "what": "Base-case forecast and valuation"
+      },
+      {
+        "name": "Model_Bull",
+        "what": "Bull case, same structure"
+      },
+      {
+        "name": "Model_Bear",
+        "what": "Bear case, same structure"
+      },
+      {
+        "name": "Valuation",
+        "what": "Summary, cross-checks and checks"
+      },
+      {
+        "name": "Sensitivity",
+        "what": "Two-way grids that re-run the model"
+      },
+      {
+        "name": "Brokers",
+        "what": "Every broker call and consensus"
+      },
+      {
+        "name": "Peers",
+        "what": "Peer multiples and returns"
+      },
+      {
+        "name": "Prices",
+        "what": "Price history for beta and returns"
+      },
+      {
+        "name": "Sources",
+        "what": "Source index for every figure"
+      }
+    ]
+  }
+}

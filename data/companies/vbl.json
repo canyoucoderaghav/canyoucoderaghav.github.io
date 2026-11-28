@@ -1,0 +1,819 @@
+{
+  "id": "vbl",
+  "order": 2,
+  "name": "Varun Beverages",
+  "ticker": "VBL",
+  "price_file": "VBL",
+  "sector": "Beverages (PepsiCo bottler)",
+  "year_end": "December (CY)",
+  "benchmarks": [
+    "NIFTYFMCG",
+    "NIFTY50"
+  ],
+  "initiation": {
+    "date": "2026-11-28",
+    "ref_price": 424.9,
+    "ref_price_date": "2026-11-27",
+    "fair_value": 420,
+    "value_date": "Dec-27",
+    "upside15_level": 365
+  },
+  "headline": "An excellent operator at a full price: a DCF at a CAPM cost of capital cannot support 35x forward earnings",
+  "one_liner": "Forecasts close to the Street; the 28% gap to broker targets comes from blending in a DCF rather than relying on a P/E multiple alone.",
+  "method": "50/50 blend of a 10-year DCF (FCFF, 12.55% WACC) and 35x CY28E EPS",
+  "scenarios": [
+    {
+      "name": "Bear",
+      "value": 277,
+      "weight": 0.2,
+      "note": "Price war with Campa and a listed Coca-Cola bottler; volume growth halves; margin 21.5%"
+    },
+    {
+      "name": "Base",
+      "value": 419,
+      "weight": 0.6,
+      "note": "Volume +15% in CY27E fading to 8%; realisation +3% a year; margin 23.5% by CY29E"
+    },
+    {
+      "name": "Bull",
+      "value": 494,
+      "weight": 0.2,
+      "note": "Hot summers and faster Africa growth; margin back to 24.5%"
+    }
+  ],
+  "prob_weighted": 406,
+  "key_stats": [
+    {
+      "label": "WACC",
+      "value": "12.55%",
+      "note": "cost of equity 12.65%"
+    },
+    {
+      "label": "DCF value",
+      "value": "₹309",
+      "note": "terminal value 65% of EV"
+    },
+    {
+      "label": "P/E value",
+      "value": "₹528",
+      "note": "35x CY28E EPS ₹15.1"
+    },
+    {
+      "label": "Price-implied WACC",
+      "value": "10.4%",
+      "note": "an ERP of about 3%"
+    }
+  ],
+  "thesis": [
+    {
+      "title": "The growth engine is back on",
+      "text": "After a wet 2025 summer held volume growth to 8.5%, volumes rose 21% in the first nine months of 2026, with India up 22.5% in Q3 and international up 40% on Twizza. CY27E EPS of ₹12.6 sits between the two full broker reports (₹12.4–12.9)."
+    },
+    {
+      "title": "Margins and cash flow are the weak spots",
+      "text": "Q3 EBITDA margin fell 140 bp to 21.6% as lower-margin international volume and packaging costs rose. Over CY21–25 operating cash of ₹12,300 cr was almost fully absorbed by ₹13,100 cr of investment; free cash flow turns clearly positive only from CY27E."
+    },
+    {
+      "title": "The price already pays for the base case",
+      "text": "At ₹425 the stock trades at 33.7x CY27E EPS. The DCF gives ₹309 and 35x CY28E gives ₹528; the blend is ₹419. The bear case (−35%) is larger than the bull case (+16%)."
+    }
+  ],
+  "view_triggers": {
+    "positive": "Price below about ₹365, or EBITDA margin back above 23.5% with volume growth in the high teens.",
+    "negative": "Campa's ₹10 price point forcing realisation cuts, or CY27 capex overshooting guidance."
+  },
+  "overview": "Makes, bottles and distributes PepsiCo's soft drinks, juices and water in India and 14 other countries, under an India franchise that runs to April 2049. 54 plants (38 in India). More than 90% of PepsiCo's India beverage volume. Promoter (RJ Corp, Ravi Jaipuria family) holds 59.4%. PepsiCo owns the brands and supplies concentrate; VBL owns the plants, trucks, coolers and retail reach, so it earns a bottler's return on a large asset base.",
+  "summary_table": {
+    "unit": "₹ crore / ₹ per share",
+    "cols": [
+      "CY24A",
+      "CY25A",
+      "CY26E",
+      "CY27E",
+      "CY28E"
+    ],
+    "rows": [
+      [
+        "Revenue",
+        "20,008",
+        "21,685",
+        "27,249",
+        "32,277",
+        "37,567"
+      ],
+      [
+        "EBITDA",
+        "4,818",
+        "5,070",
+        "6,077",
+        "7,359",
+        "8,716"
+      ],
+      [
+        "EBITDA margin (%)",
+        "24.1",
+        "23.4",
+        "22.3",
+        "22.8",
+        "23.2"
+      ],
+      [
+        "Net profit",
+        "2,634",
+        "3,062",
+        "3,442",
+        "4,265",
+        "5,105"
+      ],
+      [
+        "EPS (₹)",
+        "7.8",
+        "9.1",
+        "10.2",
+        "12.6",
+        "15.1"
+      ],
+      [
+        "RoE (%)",
+        "22.4",
+        "16.9",
+        "16.4",
+        "17.7",
+        "18.4"
+      ],
+      [
+        "P/E at ₹425 (x)",
+        "54.6",
+        "46.9",
+        "41.8",
+        "33.7",
+        "28.2"
+      ],
+      [
+        "EV/EBITDA at ₹425 (x)",
+        "30.3",
+        "28.8",
+        "24.0",
+        "19.8",
+        "16.7"
+      ]
+    ],
+    "note": "EPS on 338.26 crore shares. EV includes ₹2,000 cr net debt and ₹170 cr minority interest."
+  },
+  "charts": {
+    "earnings": {
+      "label": "EPS (₹)",
+      "periods": [
+        "CY24",
+        "CY25",
+        "CY26E",
+        "CY27E",
+        "CY28E",
+        "CY29E",
+        "CY30E"
+      ],
+      "values": [
+        7.8,
+        9.1,
+        10.2,
+        12.6,
+        15.1,
+        17.8,
+        20.5
+      ],
+      "first_forecast": 2
+    },
+    "returns": {
+      "label": "EBITDA margin (%)",
+      "periods": [
+        "CY21",
+        "CY22",
+        "CY23",
+        "CY24",
+        "CY25",
+        "CY26E",
+        "CY27E",
+        "CY28E",
+        "CY29E",
+        "CY30E"
+      ],
+      "values": [
+        19.2,
+        21.7,
+        23.2,
+        24.1,
+        23.4,
+        22.3,
+        22.8,
+        23.2,
+        23.5,
+        23.5
+      ],
+      "first_forecast": 5
+    }
+  },
+  "history_table": {
+    "unit": "₹ crore",
+    "cols": [
+      "CY21",
+      "CY22",
+      "CY23",
+      "CY24",
+      "CY25",
+      "9M CY26"
+    ],
+    "rows": [
+      [
+        "Volume (mn cases)",
+        "569",
+        "802",
+        "913",
+        "1,124",
+        "1,220",
+        "1,190"
+      ],
+      [
+        "Revenue",
+        "8,823",
+        "13,173",
+        "16,043",
+        "20,008",
+        "21,685",
+        "21,815"
+      ],
+      [
+        "EBITDA",
+        "1,694",
+        "2,863",
+        "3,717",
+        "4,818",
+        "5,070",
+        "5,275"
+      ],
+      [
+        "EBITDA margin (%)",
+        "19.2",
+        "21.7",
+        "23.2",
+        "24.1",
+        "23.4",
+        "24.2"
+      ],
+      [
+        "Net profit",
+        "746",
+        "1,550",
+        "2,102",
+        "2,634",
+        "3,062",
+        "3,202"
+      ],
+      [
+        "Cash from operations",
+        "1,231",
+        "1,790",
+        "2,391",
+        "3,381",
+        "3,509",
+        "–"
+      ],
+      [
+        "Cash used in investing",
+        "1,008",
+        "1,769",
+        "3,288",
+        "4,311",
+        "2,725",
+        "–"
+      ]
+    ],
+    "note": "9M figures restated for the Kenya acquisition."
+  },
+  "drivers": {
+    "cols": [
+      "CY26E",
+      "CY27E",
+      "CY28E",
+      "CY29E",
+      "CY30E"
+    ],
+    "rows": [
+      [
+        "Volume growth",
+        "22.0%",
+        "15.0%",
+        "13.0%",
+        "12.0%",
+        "11.0%",
+        "Fades about 1 pt a year to 8% by CY35E"
+      ],
+      [
+        "Realisation growth",
+        "3.0%",
+        "3.0%",
+        "3.0%",
+        "3.0%",
+        "3.0%",
+        "Above Q3's 2.2%, below inflation"
+      ],
+      [
+        "EBITDA margin",
+        "22.3%",
+        "22.8%",
+        "23.2%",
+        "23.5%",
+        "23.5%",
+        "International plants fill; packaging normalises"
+      ],
+      [
+        "Capex (₹ cr)",
+        "1,799",
+        "1,937",
+        "2,254",
+        "2,514",
+        "2,824",
+        "6.0% of revenue in CY27E, 5.5% long run"
+      ],
+      [
+        "FCFF (₹ cr)",
+        "2,686",
+        "3,626",
+        "4,375",
+        "5,251",
+        "6,076",
+        "Turns clearly positive as the build-out ends"
+      ]
+    ]
+  },
+  "peers": {
+    "cols": [
+      "P/E TTM (x)",
+      "RoE (%)",
+      "OPM (%)",
+      "3-yr sales CAGR",
+      "3-yr profit CAGR"
+    ],
+    "rows": [
+      [
+        "Varun Beverages",
+        "41.0",
+        "16.4",
+        "23",
+        "18.1%",
+        "25.5%"
+      ],
+      [
+        "Hindustan Unilever",
+        "44.8",
+        "31.0",
+        "23",
+        "2.0%",
+        "14.0%"
+      ],
+      [
+        "Nestle India",
+        "63.0",
+        "73.2",
+        "23",
+        "11.0%",
+        "13.0%"
+      ],
+      [
+        "Tata Consumer",
+        "67.0",
+        "7.4",
+        "14",
+        "14.0%",
+        "13.0%"
+      ],
+      [
+        "United Spirits",
+        "59.2",
+        "21.0",
+        "18",
+        "6.0%",
+        "23.0%"
+      ]
+    ],
+    "note": "screener.in, 27-Nov-2026. VBL year ends December, peers March."
+  },
+  "valuation_build": {
+    "rows": [
+      [
+        "PV of FCFF, CY27E–CY35E (₹ cr)",
+        "33,533"
+      ],
+      [
+        "PV of terminal value (₹ cr)",
+        "62,269"
+      ],
+      [
+        "Enterprise value, Dec-26 (₹ cr)",
+        "95,802"
+      ],
+      [
+        "Less net debt and minority interest (₹ cr)",
+        "2,170"
+      ],
+      [
+        "DCF per share, Dec-26 (₹)",
+        "277"
+      ],
+      [
+        "DCF value, Dec-27 (₹)",
+        "309"
+      ],
+      [
+        "P/E value: 35x CY28E EPS ₹15.1 (₹)",
+        "528"
+      ],
+      [
+        "50/50 blended fair value (₹)",
+        "419"
+      ]
+    ],
+    "unit": ""
+  },
+  "capm": [
+    [
+      "Risk-free",
+      "7.29% G-sec less 1.87% default spread",
+      "7.29% G-sec"
+    ],
+    [
+      "Beta",
+      "1.00",
+      "1.00"
+    ],
+    [
+      "Equity risk premium",
+      "7.08% (India total ERP)",
+      "5.5% over G-sec"
+    ],
+    [
+      "Cost of equity",
+      "12.50%",
+      "12.79%"
+    ]
+  ],
+  "capm_used": "Cost of equity 12.65% (average); WACC 12.55% with debt at 1.4% of capital; terminal growth 6.0%",
+  "sensitivity": {
+    "title": "Blended fair value (₹): WACC vs target P/E",
+    "row_label": "WACC",
+    "col_label": "P/E",
+    "cols": [
+      "30x",
+      "32.5x",
+      "35x",
+      "37.5x",
+      "40x"
+    ],
+    "rows": [
+      [
+        "11.55%",
+        413,
+        431,
+        450,
+        469,
+        488
+      ],
+      [
+        "12.05%",
+        395,
+        414,
+        433,
+        452,
+        471
+      ],
+      [
+        "12.55%",
+        381,
+        400,
+        419,
+        438,
+        457
+      ],
+      [
+        "13.05%",
+        369,
+        388,
+        406,
+        425,
+        444
+      ],
+      [
+        "13.55%",
+        358,
+        377,
+        396,
+        415,
+        433
+      ]
+    ],
+    "base": [
+      2,
+      2
+    ]
+  },
+  "brokers": [
+    {
+      "broker": "CLSA",
+      "date": "2026-07-29",
+      "rating": "Buy",
+      "tp": 629,
+      "basis": "Press"
+    },
+    {
+      "broker": "UBS",
+      "date": "2026-07-29",
+      "rating": "n.a.",
+      "tp": 585,
+      "basis": "Press"
+    },
+    {
+      "broker": "Citi",
+      "date": "2026-07-29",
+      "rating": "Buy",
+      "tp": 580,
+      "basis": "Press"
+    },
+    {
+      "broker": "Motilal Oswal",
+      "date": "2026-10-01",
+      "rating": "Buy",
+      "tp": 560,
+      "basis": "Report excerpt",
+      "eps": 12.4
+    },
+    {
+      "broker": "Morgan Stanley",
+      "date": "2026-07-29",
+      "rating": "Overweight",
+      "tp": 557,
+      "basis": "Press"
+    },
+    {
+      "broker": "HSBC",
+      "date": "2026-11-02",
+      "rating": "Buy",
+      "tp": 540,
+      "basis": "Press"
+    },
+    {
+      "broker": "Jefferies",
+      "date": "2026-11-02",
+      "rating": "Buy",
+      "tp": 530,
+      "basis": "Press"
+    },
+    {
+      "broker": "Emkay Global",
+      "date": "2026-07-29",
+      "rating": "Buy",
+      "tp": 525,
+      "basis": "Press"
+    },
+    {
+      "broker": "Goldman Sachs",
+      "date": "2026-11-02",
+      "rating": "Buy",
+      "tp": 520,
+      "basis": "Press"
+    },
+    {
+      "broker": "Axis Direct",
+      "date": "2026-11-02",
+      "rating": "Buy",
+      "tp": 515,
+      "basis": "35x Sep-28E EPS",
+      "eps": 12.9
+    },
+    {
+      "broker": "JM Financial",
+      "date": "2026-07-29",
+      "rating": "Buy",
+      "tp": 505,
+      "basis": "Press"
+    },
+    {
+      "broker": "Elara Securities",
+      "date": "2026-07-29",
+      "rating": "n.a.",
+      "tp": 490,
+      "basis": "Press"
+    }
+  ],
+  "eps_label": "CY27E EPS",
+  "our_eps": 12.6,
+  "broker_view": {
+    "agree": "Volume growth has recovered strongly, Africa and Twizza add a second engine, the capex cycle is ending and the stock has de-rated a long way from its 2024 high.",
+    "disagree": "July calls (₹490–629) were made when the stock was higher; the four post-Q3 calls are tightly grouped at ₹515–540. The spread reflects how much each broker allows for margin pressure and Campa."
+  },
+  "bridge": [
+    {
+      "step": "My base case (50% DCF at 12.55% + 50% 35x CY28E)",
+      "value": 419
+    },
+    {
+      "step": "Keep the blend, WACC 11.0%",
+      "value": 473
+    },
+    {
+      "step": "Keep the blend, WACC 10.0%",
+      "value": 531
+    },
+    {
+      "step": "Drop the DCF: 35x CY28E EPS only",
+      "value": 528
+    }
+  ],
+  "bridge_note": "The broker median of ₹535 matches either a pure P/E approach or a blend at a 10% WACC.",
+  "risks": {
+    "up": [
+      "Another hot summer in 2027",
+      "Faster margin recovery as international plants scale",
+      "KIVA Spirits (ready-to-drink alcohol) and Africa snack deals",
+      "A further re-rating of Indian consumer multiples"
+    ],
+    "down": [
+      "Price war: a 1% fall in realisation cuts EBITDA by about 4%",
+      "An early or heavy monsoon, as in 2025",
+      "Dependence on PepsiCo for brands, concentrate and territory",
+      "Currency risk in Zimbabwe, Zambia and the DRC",
+      "Sugar taxes or plastic packaging rules",
+      "Related-party transactions within the promoter group"
+    ]
+  },
+  "catalysts": [
+    [
+      "Feb-2027",
+      "Q4 CY26 results and CY27 guidance",
+      "Margin trend, capex plan, India realisation"
+    ],
+    [
+      "Mar–Jun 2027",
+      "Summer season",
+      "Weather and Campa's summer pricing set CY27 volume"
+    ],
+    [
+      "H1 2027",
+      "Hindustan Coca-Cola Holdings listing",
+      "How hard the second bottler will compete"
+    ],
+    [
+      "Jul-2027",
+      "Q2 CY27 results",
+      "Peak-quarter volume and margin"
+    ]
+  ],
+  "files": {
+    "pdf": "files/VBL_Initiation.pdf",
+    "model": "files/VBL_Model.xlsx",
+    "doc": ""
+  },
+  "report_pages": 12,
+  "sources": [
+    "Varun Beverages Q3 CY26 presentation, press release and earnings call",
+    "screener.in: VBL and consumer staples peers",
+    "Broker notes read: Axis Direct result update (Nov-2026); Motilal Oswal report excerpt (Oct-2026)",
+    "Press coverage of broker calls: NDTV Profit, Business Today",
+    "Industry: Knowledge Sourcing, ET BrandEquity, New Indian Express",
+    "Trading Economics (10Y yield); Damodaran (ERP); prices: Yahoo Finance (VBL.NS, ^CNXFMCG, ^NSEI)"
+  ],
+  "pitch": "Varun Beverages is executing well and my earnings are close to consensus. The difference is method: a DCF at a CAPM cost of capital supports about ₹309, while the Street's 35x P/E gives ₹528. At ₹425 the price needs a 10.4% WACC to work, so I blend the two rather than rely on the multiple.",
+  "model_shots": [
+    {
+      "src": "assets/vbl/model-1.png",
+      "title": "Assumptions: cost of capital",
+      "caption": "① and ② CAPM two ways, ③ average cost of equity, ④ the WACC used (debt is 1.4% of capital)."
+    },
+    {
+      "src": "assets/vbl/model-2.png",
+      "title": "Model_Base: forecast to free cash flow",
+      "caption": "① Drivers, ② volume × realisation per case builds revenue, then EBITDA down to EPS, ③ free cash flow to the firm after capex and working capital."
+    },
+    {
+      "src": "assets/vbl/model-3.png",
+      "title": "Model_Base: DCF and P/E blend",
+      "caption": "① PV of FCFF to CY35E, ② PV of terminal value, ③ DCF per share rolled forward to Dec-27, ④ 35x CY28E EPS, ⑤ the 50/50 blended fair value."
+    },
+    {
+      "src": "assets/vbl/model-4.png",
+      "title": "Valuation: summary across scenarios",
+      "caption": "① DCF value, ② P/E value, ③ blended fair value, ④ probability-weighted value, ⑤ the WACC today's price implies (10.4%)."
+    },
+    {
+      "src": "assets/vbl/model-5.png",
+      "title": "Sensitivity",
+      "caption": "① DCF value across WACC and terminal growth, ② blended value across WACC and target P/E."
+    },
+    {
+      "src": "assets/vbl/model-6.png",
+      "title": "Brokers: the Street on the same page",
+      "caption": "① Latest call per broker with its source code, ② my base case, ③ consensus statistics."
+    }
+  ],
+  "report_previews": [
+    {
+      "src": "assets/vbl/report-01.jpg",
+      "caption": "p1: Summary, fair value and stock data"
+    },
+    {
+      "src": "assets/vbl/report-02.jpg",
+      "caption": "p2: Company overview and industry"
+    },
+    {
+      "src": "assets/vbl/report-03.jpg",
+      "caption": "p3: Business analysis"
+    },
+    {
+      "src": "assets/vbl/report-04.jpg",
+      "caption": "p4: Competitive positioning"
+    },
+    {
+      "src": "assets/vbl/report-05.jpg",
+      "caption": "p5: Historical financial analysis"
+    },
+    {
+      "src": "assets/vbl/report-06.jpg",
+      "caption": "p6: Forecasts"
+    },
+    {
+      "src": "assets/vbl/report-07.jpg",
+      "caption": "p7: Valuation"
+    },
+    {
+      "src": "assets/vbl/report-08.jpg",
+      "caption": "p8: Brokerage consensus"
+    },
+    {
+      "src": "assets/vbl/report-09.jpg",
+      "caption": "p9: Bridge to the Street and price performance"
+    },
+    {
+      "src": "assets/vbl/report-10.jpg",
+      "caption": "p10: Thesis, risks and catalysts"
+    },
+    {
+      "src": "assets/vbl/report-11.jpg",
+      "caption": "p11: Conclusion and financial summary"
+    },
+    {
+      "src": "assets/vbl/report-12.jpg",
+      "caption": "p12: Sources and disclaimer"
+    }
+  ],
+  "workbook": {
+    "formulas": 1012,
+    "sheets": [
+      {
+        "name": "README",
+        "what": "How the workbook is laid out"
+      },
+      {
+        "name": "Historical",
+        "what": "Reported financials and ratios"
+      },
+      {
+        "name": "Assumptions",
+        "what": "Every input and scenario driver"
+      },
+      {
+        "name": "Model_Base",
+        "what": "Base-case forecast and valuation"
+      },
+      {
+        "name": "Model_Bull",
+        "what": "Bull case, same structure"
+      },
+      {
+        "name": "Model_Bear",
+        "what": "Bear case, same structure"
+      },
+      {
+        "name": "Valuation",
+        "what": "Summary, cross-checks and checks"
+      },
+      {
+        "name": "Sensitivity",
+        "what": "Two-way grids that re-run the model"
+      },
+      {
+        "name": "Brokers",
+        "what": "Every broker call and consensus"
+      },
+      {
+        "name": "Peers",
+        "what": "Peer multiples and returns"
+      },
+      {
+        "name": "Prices",
+        "what": "Price history for beta and returns"
+      },
+      {
+        "name": "Sources",
+        "what": "Source index for every figure"
+      }
+    ]
+  }
+}

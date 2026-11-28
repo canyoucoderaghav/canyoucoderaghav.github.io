@@ -1,0 +1,314 @@
+{
+  "_help": "Copy to data/companies/<id>.json, fill every field, add the price series to data/benchmarks.json, run scripts/update_prices.py --range 5y. Files starting with _ are ignored by the build.",
+  "id": "tickerlowercase",
+  "order": 3,
+  "name": "Company Name",
+  "ticker": "NSETICKER",
+  "price_file": "NSETICKER",
+  "sector": "Sector (one phrase)",
+  "year_end": "March (FY)",
+  "benchmarks": [
+    "SECTORINDEX",
+    "NIFTY50"
+  ],
+  "initiation": {
+    "date": "YYYY-MM-DD",
+    "ref_price": 0.0,
+    "ref_price_date": "YYYY-MM-DD",
+    "fair_value": 0,
+    "value_date": "Mon-YY",
+    "upside15_level": 0
+  },
+  "headline": "The finding in one sentence (becomes the page title)",
+  "one_liner": "Where we differ from the Street, in one sentence",
+  "method": "Valuation method in one phrase",
+  "scenarios": [
+    {
+      "name": "Bear",
+      "value": 0,
+      "weight": 0.2,
+      "note": "What it assumes"
+    },
+    {
+      "name": "Base",
+      "value": 0,
+      "weight": 0.6,
+      "note": ""
+    },
+    {
+      "name": "Bull",
+      "value": 0,
+      "weight": 0.2,
+      "note": ""
+    }
+  ],
+  "prob_weighted": 0,
+  "key_stats": [
+    {
+      "label": "Cost of equity",
+      "value": "0.0%",
+      "note": ""
+    }
+  ],
+  "thesis": [
+    {
+      "title": "Point one",
+      "text": ""
+    },
+    {
+      "title": "Point two",
+      "text": ""
+    },
+    {
+      "title": "Point three",
+      "text": ""
+    }
+  ],
+  "view_triggers": {
+    "positive": "",
+    "negative": ""
+  },
+  "overview": "What the business is, 3–5 sentences",
+  "summary_table": {
+    "unit": "₹ crore / ₹ per share",
+    "cols": [
+      "Y-1A",
+      "Y0A",
+      "Y1E",
+      "Y2E",
+      "Y3E"
+    ],
+    "rows": [
+      [
+        "Revenue",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "note": ""
+  },
+  "charts": {
+    "earnings": {
+      "label": "EPS (₹)",
+      "periods": [
+        "Y-1",
+        "Y0",
+        "Y1E"
+      ],
+      "values": [
+        0,
+        0,
+        0
+      ],
+      "first_forecast": 2
+    },
+    "returns": {
+      "label": "RoE (%) or EBITDA margin (%)",
+      "periods": [
+        "Y-1",
+        "Y0",
+        "Y1E"
+      ],
+      "values": [
+        0,
+        0,
+        0
+      ],
+      "first_forecast": 2
+    }
+  },
+  "history_table": {
+    "unit": "₹ crore",
+    "cols": [
+      "Y-4",
+      "Y-3",
+      "Y-2",
+      "Y-1",
+      "Y0"
+    ],
+    "rows": [
+      [
+        "Revenue",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "note": ""
+  },
+  "drivers": {
+    "cols": [
+      "Y1E",
+      "Y2E",
+      "Y3E",
+      "Y4E",
+      "Y5E"
+    ],
+    "rows": [
+      [
+        "Driver",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Why"
+      ]
+    ]
+  },
+  "peers": {
+    "cols": [
+      "P/E TTM (x)",
+      "RoE (%)"
+    ],
+    "rows": [
+      [
+        "Company",
+        "",
+        ""
+      ]
+    ],
+    "note": "Source, date"
+  },
+  "valuation_build": {
+    "rows": [
+      [
+        "Step",
+        "value"
+      ]
+    ],
+    "unit": "₹ per share"
+  },
+  "capm": [
+    [
+      "Risk-free",
+      "",
+      ""
+    ],
+    [
+      "Beta",
+      "",
+      ""
+    ],
+    [
+      "Equity risk premium",
+      "",
+      ""
+    ],
+    [
+      "Cost of equity",
+      "",
+      ""
+    ]
+  ],
+  "capm_used": "",
+  "sensitivity": {
+    "title": "Fair value (₹): X vs Y",
+    "row_label": "k",
+    "col_label": "g",
+    "cols": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "rows": [
+      [
+        "row",
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "base": [
+      2,
+      2
+    ]
+  },
+  "brokers": [
+    {
+      "broker": "Broker name",
+      "date": "YYYY-MM-DD",
+      "rating": "Buy",
+      "tp": 0,
+      "basis": "Press / method",
+      "eps": null
+    }
+  ],
+  "eps_label": "FY28E EPS",
+  "our_eps": 0,
+  "broker_view": {
+    "agree": "",
+    "disagree": ""
+  },
+  "bridge": [
+    {
+      "step": "Our base case",
+      "value": 0
+    },
+    {
+      "step": "Change one assumption",
+      "value": 0
+    }
+  ],
+  "bridge_note": "",
+  "risks": {
+    "up": [
+      ""
+    ],
+    "down": [
+      ""
+    ]
+  },
+  "catalysts": [
+    [
+      "When",
+      "Event",
+      "What to watch"
+    ]
+  ],
+  "files": {
+    "pdf": "files/Company_Initiation.pdf",
+    "model": "files/Company_Model.xlsx",
+    "doc": ""
+  },
+  "report_pages": 0,
+  "sources": [
+    "Company filings",
+    "Data sources",
+    "Broker notes read",
+    "Press coverage",
+    "Prices: Yahoo Finance"
+  ],
+  "pitch": "The call in three sentences: what the business is, where you differ from the Street, and why.",
+  "model_shots": [
+    {
+      "src": "assets/<id>/model-1.png",
+      "title": "Sheet name",
+      "caption": "What the reader should notice"
+    }
+  ],
+  "report_previews": [
+    {
+      "src": "assets/<id>/report-1.png",
+      "caption": "Page 1: cover and summary"
+    }
+  ],
+  "workbook": {
+    "formulas": 0,
+    "sheets": [
+      {
+        "name": "Sheet",
+        "what": "What it holds"
+      }
+    ]
+  }
+}
