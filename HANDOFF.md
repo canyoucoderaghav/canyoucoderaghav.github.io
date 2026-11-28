@@ -8,6 +8,11 @@ State as of 29-Nov-2026.
 - Reports exist as Claude docs (private to Raghav) and as designed PDFs + Excel models (downloaded from the original chat).
 - **Portfolio site** live at https://canyoucoderaghav.github.io (repo canyoucoderaghav/canyoucoderaghav.github.io, served from the repo root): home with profile and photo, research hub, one tab per company carrying the full report as a story (all sections and tables, PDF exhibits, interactive charts, annotated model screenshots, page previews, downloads), call tracker (with an explainer), experience. All figures come from `data/companies/*.json` (mirroring the reports) and `data/profile.json` (mirroring the ER resume of 28-Nov-26).
 
+## Changes on 29-Nov-2026
+- Home hero: the small round avatar became a framed 4:5 portrait (`assets/raghav_portrait.jpg`, lightly sharpened) on the right; the duplicate "Initiations of coverage" box was removed from the hero (coverage cards sit one section below).
+- New "Off the clock" interests section on Home (`interests` in `data/profile.json`). Raghav is vegetarian.
+- Project bullets in `profile.json` and `files/Raghav_Mundra_Resume.pdf` now match the 29-Nov ER resume (which links GitHub canyoucoderaghav and this site).
+
 ## Standing decisions
 - Educational framing on the site pages: fair value, range and the 15%-upside level, no rating badge. The downloadable PDFs and models are published unchanged (they include the 'Neutral, educational stance' box), by Raghav's choice.
 - Contact on the public site: email, phone, LinkedIn (raghavbitsp), GitHub (canyoucoderaghav).
@@ -19,5 +24,4 @@ State as of 29-Nov-2026.
 - Raghav chose to publish now; a Morgan Stanley compliance check was recommended.
 
 ## Open
-- Resume links to github.com/raghavbitsp; the site lives under canyoucoderaghav. Update one of them.
 - Next company: see `ADD_A_COMPANY.md`.
