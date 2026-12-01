@@ -62,7 +62,7 @@
    [
     "EPS (Rs)",
     "44.0",
-    "48.5",
+    "48.4",
     "52.6",
     "60.4",
     "69.9"
@@ -70,7 +70,7 @@
    [
     "Book value per share (Rs)",
     "328",
-    "366",
+    "365",
     "405",
     "451",
     "504"
@@ -102,7 +102,7 @@
    [
     "P/B at ₹857 (x)",
     "2.61",
-    "2.34",
+    "2.35",
     "2.12",
     "1.90",
     "1.70"
@@ -654,7 +654,7 @@
    ],
    [
     "EPS (Rs)",
-    "48.5",
+    "48.4",
     "52.6",
     "60.4",
     "69.9",
@@ -663,7 +663,7 @@
    ],
    [
     "BVPS (Rs)",
-    "366",
+    "365",
     "405",
     "451",
     "504",
@@ -1118,7 +1118,7 @@
  },
  {
   "t": "p",
-  "html": "<i>Source: our model (bridge run).</i>"
+  "html": "<i>Source: our Python model (bridge run).</i>"
  },
  {
   "t": "p",
@@ -1243,7 +1243,7 @@
  },
  {
   "t": "p",
-  "html": "<b>We value HDFC Bank at ₹880 for Dec-27, 3% above the current ₹857, and rate it Neutral.</b> Our rating scale is Buy above +15%, Add +5% to +15%, Neutral −5% to +5% and Sell below −5%. Because this is an educational project, the public version shows no rating. The business is in better shape than the October share price suggested. After November&#x27;s rally, the stock now prices in most of the recovery we expect. We would turn positive below about ₹765, or if margins and funding move onto our bull-case path."
+  "html": "<b>We value HDFC Bank at ₹880 for Dec-27, 3% above the current ₹857, and rate it Neutral.</b> Our rating scale is Buy above +15%, Add +5% to +15%, Neutral −5% to +5% and Sell below −5%. The business is in better shape than the October share price suggested. After November&#x27;s rally, the stock now prices in most of the recovery we expect. We would turn positive below about ₹765, or if margins and funding move onto our bull-case path."
  },
  {
   "t": "p",

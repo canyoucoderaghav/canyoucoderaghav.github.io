@@ -485,7 +485,7 @@
    [
     "Capex",
     "",
-    "1,799",
+    "1,798",
     "1,937",
     "2,254",
     "2,514",
@@ -830,7 +830,7 @@
  },
  {
   "t": "p",
-  "html": "<b>All 12 brokers we found are positive on VBL. Their median target is ₹535, 26% above the current price and 28% above our fair value.</b> We count each broker&#x27;s latest dated call only. Four calls came after the Q3 results on 30 October; the other eight date from July, after Q2, when the stock was higher. The post-Q3 median is ₹525."
+  "html": "<b>All 12 brokers we found are positive on VBL. Their median target is ₹535, 26% above the current price and 28% above our fair value.</b> We count each broker&#x27;s latest dated call only. Four calls came after the Q3 results on 30 October. Motilal Oswal&#x27;s dates from 1 October, and the other seven from July, after Q2, when the stock was higher. The post-Q3 median is ₹525."
  },
  {
   "t": "exhibit",
@@ -884,7 +884,7 @@
  },
  {
   "t": "p",
-  "html": "<i>Source: our model (engine.py, bridge run).</i>"
+  "html": "<i>Source: our Python model (bridge run).</i>"
  },
  {
   "t": "p",
@@ -1021,6 +1021,6 @@
  },
  {
   "t": "p",
-  "html": "<i>This report is an educational exercise by Raghav, an M.Sc. Economics student at BITS Pilani. It is not investment advice. Prices as of 27-Nov-2026.</i>"
+  "html": "<b>Disclaimer.</b> This report is an independent educational project by Raghav, a student, written to demonstrate equity research methods. It is not investment advice, a recommendation, or an offer to buy or sell securities. The author is not registered with SEBI as a research analyst. The views are the author&#x27;s own and do not represent any employer. Forecasts are estimates and may be wrong. Broker research was used only as a reference for comparison. Broker figures are cited from the reports themselves or from press coverage, as listed in the source index. No proprietary broker models or text are reproduced. Prices are as of 27-Nov-2026."
  }
 ]
