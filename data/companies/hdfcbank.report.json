@@ -116,7 +116,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex01.png",
-  "caption": "Valuation summary: the price sits at the top of my range"
+  "caption": "Valuation summary: the price sits in the middle of my range",
+  "source": "our estimates; Yahoo Finance; broker reports and press coverage"
  },
  {
   "t": "h2",
@@ -183,7 +184,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex02.png",
-  "caption": "HDFC Bank has lagged Nifty Bank by about 24 points over two years"
+  "caption": "HDFC Bank has lagged Nifty Bank by about 24 points over two years",
+  "source": "Yahoo Finance monthly closes, to 27-Nov-2026"
  },
  {
   "t": "h2",
@@ -227,7 +229,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex03.png",
-  "caption": "Borrowings have halved as a share of liabilities; the CASA ratio kept slipping"
+  "caption": "Borrowings have halved as a share of liabilities; the CASA ratio kept slipping",
+  "source": "HDFC Bank Q2 FY27 investor presentation"
  },
  {
   "t": "p",
@@ -246,7 +249,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex05.png",
-  "caption": "The loan mix is shifting towards business banking"
+  "caption": "The loan mix is shifting towards business banking",
+  "source": "HDFC Bank Q2 FY27 investor presentation; SME split approximated"
  },
  {
   "t": "p",
@@ -259,7 +263,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex04.png",
-  "caption": "NII keeps growing while the margin sits at a 12-quarter low"
+  "caption": "NII keeps growing while the margin sits at a 12-quarter low",
+  "source": "HDFC Bank Q2 FY27 investor presentation"
  },
  {
   "t": "p",
@@ -272,7 +277,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex09.png",
-  "caption": "Asset quality has held steady or improved"
+  "caption": "Asset quality has held steady or improved",
+  "source": "screener.in, company filings; HDFC Bank Q2 FY27 investor presentation"
  },
  {
   "t": "p",
@@ -281,7 +287,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex08.png",
-  "caption": "RoE has fallen about 300 bp since the merger while capital kept building"
+  "caption": "RoE has fallen about 300 bp since the merger while capital kept building",
+  "source": "HDFC Bank Q2 FY27 investor presentation; cost of equity from my estimates"
  },
  {
   "t": "h2",
@@ -358,7 +365,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex06.png",
-  "caption": "Peers: price-to-book against RoE"
+  "caption": "Peers: price-to-book against RoE",
+  "source": "screener.in, company filings; prices at 27-Nov-2026"
  },
  {
   "t": "list",
@@ -382,7 +390,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex07.png",
-  "caption": "Net profit has compounded 19% a year since FY15"
+  "caption": "Net profit has compounded 19% a year since FY15",
+  "source": "screener.in, company filings"
  },
  {
   "t": "table",
@@ -706,7 +715,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex10.png",
-  "caption": "Base case: 14% EPS CAGR, RoE rising to 15.5%"
+  "caption": "Base case: 14% EPS CAGR, RoE rising to 15.5%",
+  "source": "my estimates"
  },
  {
   "t": "p",
@@ -1069,7 +1079,8 @@
  {
   "t": "exhibit",
   "src": "assets/hdfcbank/ex11.png",
-  "caption": "All 12 brokers are buyers; my base case sits below the lowest target"
+  "caption": "All 12 brokers are buyers; only Goldman Sachs sits below my fair value",
+  "source": "broker reports and press coverage, latest call per broker (Oct-2026); my estimates"
  },
  {
   "t": "brokers"

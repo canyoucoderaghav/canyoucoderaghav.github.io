@@ -108,7 +108,8 @@
  {
   "t": "exhibit",
   "src": "assets/vbl/ex01.png",
-  "caption": "Valuation summary: the DCF and P/E values sit either side of the price"
+  "caption": "Valuation summary: the DCF and P/E values sit either side of the price",
+  "source": "my estimates; Yahoo Finance; broker reports and press coverage"
  },
  {
   "t": "h2",
@@ -138,7 +139,8 @@
  {
   "t": "exhibit",
   "src": "assets/vbl/ex08.png",
-  "caption": "VBL rose 5.5x to its June-2024 peak, then fell 34%"
+  "caption": "VBL rose 5.5x to its June-2024 peak, then fell 34%",
+  "source": "Yahoo Finance monthly closes, to 27-Nov-2026"
  },
  {
   "t": "h2",
@@ -177,12 +179,14 @@
  {
   "t": "exhibit",
   "src": "assets/vbl/ex02.png",
-  "caption": "Volumes have nearly tripled since 2020"
+  "caption": "Volumes have nearly tripled since 2020",
+  "source": "Varun Beverages Q3 CY26 investor presentation"
  },
  {
   "t": "exhibit",
   "src": "assets/vbl/ex04.png",
-  "caption": "Every 2026 quarter grew 17–29% year on year; summer is the biggest quarter"
+  "caption": "Every 2026 quarter grew 17–29% year on year; summer is the biggest quarter",
+  "source": "Varun Beverages Q3 CY26 investor presentation (quarterly category volumes, restated)"
  },
  {
   "t": "p",
@@ -281,7 +285,8 @@
  {
   "t": "exhibit",
   "src": "assets/vbl/ex05.png",
-  "caption": "VBL has the lowest P/E of its peers and the fastest profit growth"
+  "caption": "VBL has the lowest P/E of its peers and the fastest profit growth",
+  "source": "screener.in, company filings, 27-Nov-2026"
  },
  {
   "t": "h2",
@@ -295,7 +300,8 @@
  {
   "t": "exhibit",
   "src": "assets/vbl/ex03.png",
-  "caption": "Revenue tripled since CY19 and the margin rose about three points"
+  "caption": "Revenue tripled since CY19 and the margin rose about three points",
+  "source": "screener.in, company filings"
  },
  {
   "t": "p",
@@ -509,7 +515,8 @@
  {
   "t": "exhibit",
   "src": "assets/vbl/ex06.png",
-  "caption": "Base case: EPS compounds about 18% a year to CY30E"
+  "caption": "Base case: EPS compounds about 18% a year to CY30E",
+  "source": "my estimates"
  },
  {
   "t": "p",
@@ -835,7 +842,8 @@
  {
   "t": "exhibit",
   "src": "assets/vbl/ex07.png",
-  "caption": "All brokers are buyers; darker bars are calls made after Q3"
+  "caption": "All brokers are buyers; darker bars are calls made after Q3",
+  "source": "Axis Direct, Motilal Oswal, NDTV Profit, Business Today"
  },
  {
   "t": "brokers"

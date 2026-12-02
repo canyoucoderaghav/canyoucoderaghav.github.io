@@ -716,51 +716,47 @@
   "report_previews": [
     {
       "src": "assets/vbl/report-01.jpg",
-      "caption": "p1: Summary, fair value and stock data"
+      "caption": "p1: Summary, fair value, key financials and stock data"
     },
     {
       "src": "assets/vbl/report-02.jpg",
-      "caption": "p2: Company overview and industry"
+      "caption": "p2: Valuation summary, company overview and industry"
     },
     {
       "src": "assets/vbl/report-03.jpg",
-      "caption": "p3: Business analysis"
+      "caption": "p3: Business: volumes, revenue and margins"
     },
     {
       "src": "assets/vbl/report-04.jpg",
-      "caption": "p4: Competitive positioning"
+      "caption": "p4: Competitive positioning and peers"
     },
     {
       "src": "assets/vbl/report-05.jpg",
-      "caption": "p5: Historical financial analysis"
+      "caption": "p5: Historical financials and forecasts"
     },
     {
       "src": "assets/vbl/report-06.jpg",
-      "caption": "p6: Forecasts"
+      "caption": "p6: Scenarios and cost of capital"
     },
     {
       "src": "assets/vbl/report-07.jpg",
-      "caption": "p7: Valuation"
+      "caption": "p7: DCF, blended value and brokerage consensus"
     },
     {
       "src": "assets/vbl/report-08.jpg",
-      "caption": "p8: Brokerage consensus"
+      "caption": "p8: Broker targets and calls"
     },
     {
       "src": "assets/vbl/report-09.jpg",
-      "caption": "p9: Bridge to the Street and price performance"
+      "caption": "p9: Bridge, investment thesis and risks"
     },
     {
       "src": "assets/vbl/report-10.jpg",
-      "caption": "p10: Thesis, risks and catalysts"
+      "caption": "p10: Catalysts, financial summary and source index"
     },
     {
       "src": "assets/vbl/report-11.jpg",
-      "caption": "p11: Conclusion and financial summary"
-    },
-    {
-      "src": "assets/vbl/report-12.jpg",
-      "caption": "p12: Sources and disclaimer"
+      "caption": "p11: Conclusion, sources and disclaimer"
     }
   ],
   "workbook": {

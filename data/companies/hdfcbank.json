@@ -718,59 +718,51 @@
   "report_previews": [
     {
       "src": "assets/hdfcbank/report-01.jpg",
-      "caption": "p1: Summary, fair value and stock data"
+      "caption": "p1: Summary, fair value, key financials and stock data"
     },
     {
       "src": "assets/hdfcbank/report-02.jpg",
-      "caption": "p2: Key financials and company overview"
+      "caption": "p2: Valuation summary, company overview and industry"
     },
     {
       "src": "assets/hdfcbank/report-03.jpg",
-      "caption": "p3: Industry and price performance"
+      "caption": "p3: Industry and business: deposits and margins"
     },
     {
       "src": "assets/hdfcbank/report-04.jpg",
-      "caption": "p4: Business: deposits, lending and margins"
+      "caption": "p4: Lending mix and competitive positioning"
     },
     {
       "src": "assets/hdfcbank/report-05.jpg",
-      "caption": "p5: Competitive positioning"
+      "caption": "p5: Peers and historical financial analysis"
     },
     {
       "src": "assets/hdfcbank/report-06.jpg",
-      "caption": "p6: Historical financial analysis"
+      "caption": "p6: Historical financials, returns and asset quality"
     },
     {
       "src": "assets/hdfcbank/report-07.jpg",
-      "caption": "p7: Returns, capital and asset quality"
+      "caption": "p7: Forecasts and scenarios"
     },
     {
       "src": "assets/hdfcbank/report-08.jpg",
-      "caption": "p8: Forecasts"
+      "caption": "p8: Valuation: cost of equity and residual income"
     },
     {
       "src": "assets/hdfcbank/report-09.jpg",
-      "caption": "p9: Valuation"
+      "caption": "p9: Sensitivities, scenarios and broker calls"
     },
     {
       "src": "assets/hdfcbank/report-10.jpg",
-      "caption": "p10: Brokerage consensus and bridge"
+      "caption": "p10: Broker targets, bridge and investment thesis"
     },
     {
       "src": "assets/hdfcbank/report-11.jpg",
-      "caption": "p11: Investment thesis"
+      "caption": "p11: Risks, catalysts and financial summary"
     },
     {
       "src": "assets/hdfcbank/report-12.jpg",
-      "caption": "p12: Risks and catalysts"
-    },
-    {
-      "src": "assets/hdfcbank/report-13.jpg",
-      "caption": "p13: Appendix: financial summary"
-    },
-    {
-      "src": "assets/hdfcbank/report-14.jpg",
-      "caption": "p14: Conclusion, sources and disclaimer"
+      "caption": "p12: Source index, conclusion and disclaimer"
     }
   ],
   "workbook": {
